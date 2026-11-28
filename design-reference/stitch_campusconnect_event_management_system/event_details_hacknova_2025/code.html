@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-secondary-fixed-variant": "#2f2ebe", "on-primary": "#ffffff", "tertiary-fixed-dim": "#89ceff", "outline": "#777587", "tertiary-fixed": "#c9e6ff", "on-tertiary-container": "#b8e0ff", "primary-fixed": "#e2dfff", "outline-variant": "#c7c4d8", "surface-bright": "#faf8ff", "on-secondary-container": "#fffbff", "inverse-primary": "#c3c0ff", "on-background": "#131b2e", "secondary-fixed": "#e1e0ff", "on-tertiary": "#ffffff", "secondary-fixed-dim": "#c0c1ff", "error": "#ba1a1a", "on-tertiary-fixed-variant": "#004c6e", "primary-fixed-dim": "#c3c0ff", "error-container": "#ffdad6", "inverse-surface": "#283044", "on-primary-container": "#dad7ff", "surface-container-lowest": "#ffffff", "on-secondary-fixed": "#07006c", "on-error": "#ffffff", "secondary": "#4648d4", "on-tertiary-fixed": "#001e2f", "surface-container-low": "#f2f3ff", "secondary-container": "#6063ee", "primary-container": "#4f46e5", "surface-tint": "#4d44e3", "inverse-on-surface": "#eef0ff", "on-primary-fixed": "#0f0069", "on-error-container": "#93000a", "primary": "#3525cd", "surface-container": "#eaedff", "on-primary-fixed-variant": "#3323cc", "on-surface": "#131b2e", "surface-dim": "#d2d9f4", "surface-container-high": "#e2e7ff", "on-secondary": "#ffffff", "surface-container-highest": "#dae2fd", "surface-variant": "#dae2fd", "background": "#faf8ff", "tertiary-container": "#006693", "tertiary": "#004d70", "surface": "#faf8ff", "on-surface-variant": "#464555" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-sm": "0.5rem", "space-xs": "0.25rem", "space-xl": "2rem", "margin": "2rem", "space-md": "1rem", "gutter-mobile": "1rem", "margin-mobile": "1rem", "gutter": "1.5rem", "space-lg": "1.5rem" }, "fontFamily": { "display-hero-mobile": [ "Plus Jakarta Sans" ], "body-md": [ "Inter" ], "body-lg": [ "Inter" ], "headline-sm": [ "Plus Jakarta Sans" ], "stat-counter": [ "Plus Jakarta Sans" ], "headline-lg-mobile": [ "Plus Jakarta Sans" ], "label-md": [ "Inter" ], "body-sm": [ "Inter" ], "headline-md": [ "Plus Jakarta Sans" ], "label-sm": [ "Inter" ], "display-hero": [ "Plus Jakarta Sans" ], "headline-lg": [ "Plus Jakarta Sans" ] }, "fontSize": { "display-hero-mobile": [ "2.25rem", { "lineHeight": "2.75rem", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "body-md": [ "0.875rem", { "lineHeight": "1.375rem", "fontWeight": "400" } ], "body-lg": [ "1.125rem", { "lineHeight": "1.75rem", "fontWeight": "400" } ], "headline-sm": [ "1.25rem", { "lineHeight": "1.75rem", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "stat-counter": [ "2.25rem", { "lineHeight": "2.5rem", "letterSpacing": "-0.03em", "fontWeight": "700" } ], "headline-lg-mobile": [ "1.5rem", { "lineHeight": "2rem", "letterSpacing": "-0.015em", "fontWeight": "600" } ], "label-md": [ "0.875rem", { "lineHeight": "1.25rem", "fontWeight": "500" } ], "body-sm": [ "0.75rem", { "lineHeight": "1.125rem", "fontWeight": "400" } ], "headline-md": [ "1.5rem", { "lineHeight": "2rem", "letterSpacing": "-0.015em", "fontWeight": "600" } ], "label-sm": [ "0.75rem", { "lineHeight": "1rem", "letterSpacing": "0.025em", "fontWeight": "600" } ], "display-hero": [ "3rem", { "lineHeight": "3.5rem", "letterSpacing": "-0.025em", "fontWeight": "700" } ], "headline-lg": [ "2rem", { "lineHeight": "2.5rem", "letterSpacing": "-0.02em", "fontWeight": "700" } ] } } } };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-md z-40 flex items-center justify-between px-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-sm"><img alt="CampusConnect Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrALkhghmuk_jkvKIDBcfMSiYf3n8dsRuTp6-26WmPuhChT7ImOpHDPOV2dFvnPAiaYPyMAWI6NDPvzjGCEioUxfwISWhuGW6ay_rfNea9PAcrq5kHylFY-M2dZbw183eqrsHbFOrWKBxZHV77AYtsUjkselkLDLUegNMpyyGZIZWRw6AxTdIhMA3_EpuHthH6YmIYeHXapOmqPeDA1O0_oHo7wFkmRZMdLl8GxGlS2rBg"/><span class="font-headline-sm text-headline-sm text-on-surface">CampusConnect</span></div><div class="h-5 w-px bg-outline-variant mx-space-xs hidden sm:block"></div><div class="flex items-center gap-space-xs bg-surface-container-low px-space-sm py-1 rounded-full"><span class="material-symbols-outlined text-[18px] text-primary">verified_user</span><select aria-label="Workspace Role Switcher" class="bg-transparent font-label-sm text-label-sm text-on-surface font-semibold focus:outline-none cursor-pointer pr-1"><option selected="" value="student">Student View</option><option value="organizer">Organizer Suite</option><option value="admin">Campus Admin</option></select></div></div><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center bg-surface-container-low px-space-sm py-1.5 rounded-lg w-72 text-on-surface-variant"><span class="material-symbols-outlined text-[18px] mr-space-xs text-outline">search</span><input aria-label="Search campus events and spaces" class="bg-transparent font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none w-full" placeholder="Search events, venues, clubs..." type="text"/><kbd class="font-label-sm text-[10px] bg-surface-container-highest px-1.5 py-0.5 rounded text-on-surface-variant font-medium">⌘K</kbd></div><nav class="hidden xl:flex items-center gap-space-md" data-active-classes="text-primary font-semibold"><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="overview" href="#">Student Hub</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="manage-events" href="#">Organizer Suite</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="admin-dashboard" href="#">Administration</a></nav><div class="flex items-center gap-space-sm"><button aria-label="Notifications" class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 bg-error rounded-full ring-2 ring-surface-container-lowest"></span></button><button aria-label="Campus Support" class="p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">help_outline</span></button><div class="h-5 w-px bg-outline-variant mx-space-xs hidden sm:block"></div><div class="flex items-center gap-space-sm pl-space-xs"><div class="relative"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5HbHWkKkGGqyNGxAs1sBb1L6CJwUJpYL6ZFpX1QKJUcm492etzpMXH_4BdzjyZpm9Xqgeue_u24nuUwRv13fZqez7dQqZBZwDVYDVQLPUd64UdeL9oK8FPb0QMHnoyZpMXskGeZ8uA9b9l2Q96xakhq5vUEDzlD277cGe5U9SLA9F8RM3ZsBvvaG5feYV1haoTR6wwplccwEdOv0BNY8JRhZElnIlSSG6T_dl28W0"/><span class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-emerald-500 rounded-full ring-2 ring-surface-container-lowest"></span></div><div class="hidden sm:flex flex-col text-left"><span class="font-label-sm text-label-sm text-on-surface leading-none">Alex Rivera</span><span class="font-body-sm text-[11px] text-on-surface-variant leading-tight">Class of '26</span></div><span class="material-symbols-outlined text-[18px] text-outline hidden sm:block">expand_more</span></div></div></div></header><aside class="fixed left-0 top-16 bottom-0 w-64 bg-surface-container-lowest z-30 flex flex-col justify-between p-space-md overflow-y-auto shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col gap-space-lg"><div class="flex flex-col gap-space-xs"><span class="font-label-sm text-label-sm uppercase text-outline px-space-sm font-semibold tracking-wider">Student Hub</span><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg"><a class="px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="overview" href="#">Overview</a><a aria-current="page" class="px-space-sm py-2 transition-colors bg-primary-container text-on-primary-container font-semibold rounded-lg" data-path="explore-events" href="#">Explore Events</a><a class="px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="my-events" href="#">My Events</a><a class="px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="profile" href="#">Profile</a></nav></div><div class="flex flex-col gap-space-xs"><span class="font-label-sm text-label-sm uppercase text-outline px-space-sm font-semibold tracking-wider">Event Organizer</span><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg"><a class="px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="manage-events" href="#">Manage Events</a><a class="px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="create-event" href="#">Create Event</a><a class="px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="participants" href="#">Participants</a><a class="px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="attendance" href="#">Attendance</a><a class="px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="reports" href="#">Reports</a></nav></div><div class="flex flex-col gap-space-xs"><span class="font-label-sm text-label-sm uppercase text-outline px-space-sm font-semibold tracking-wider">Administration</span><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg"><a class="px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="admin-dashboard" href="#">Admin Dashboard</a><a class="px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="event-approvals" href="#">Event Approvals</a><a class="px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="student-orgs" href="#">Student Orgs</a><a class="px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="payments" href="#">Payments</a><a class="px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="audit-logs" href="#">Audit Logs</a></nav></div></div><div class="pt-space-md bg-surface-container-low rounded-xl p-space-sm flex flex-col gap-space-xs"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-primary text-[20px]">campaign</span><span class="font-label-md text-label-md text-on-surface font-semibold">Fall Fest 2025</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-snug">Event submissions close Friday 5 PM.</p><a class="font-label-sm text-label-sm text-primary hover:underline font-semibold mt-1" data-path="create-event" href="#">Create Event →</a></div></aside><div class="pl-64"><main class="pt-16 min-h-screen bg-surface w-full px-space-xl py-space-lg"><div class="flex flex-col w-full">
+<!-- Sub-Navigation & Metadata Strip -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md mb-space-lg">
+<nav class="flex items-center gap-space-xs text-on-surface-variant font-label-md text-label-md">
+<a class="hover:text-primary transition-colors" href="#">Explore Events</a>
+<span class="material-symbols-outlined text-outline text-[16px]">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="#">Technical</a>
+<span class="material-symbols-outlined text-outline text-[16px]">chevron_right</span>
+<span class="text-on-surface font-semibold truncate max-w-[200px] sm:max-w-none">HackNova 2025</span>
+</nav>
+<div class="flex items-center gap-space-sm">
+<button class="flex items-center gap-space-xs px-space-md py-2 bg-surface-container-low text-on-surface rounded-lg hover:bg-surface-container transition-all active:scale-95 shadow-sm" id="bookmarkBtn">
+<span class="material-symbols-outlined text-[18px] text-primary" id="bookmarkIcon">bookmark_border</span>
+<span class="font-label-sm text-label-sm" id="bookmarkText">Save Event</span>
+</button>
+<button class="flex items-center gap-space-xs px-space-md py-2 bg-surface-container-low text-on-surface rounded-lg hover:bg-surface-container transition-all active:scale-95 shadow-sm" id="shareBtn">
+<span class="material-symbols-outlined text-[18px]">share</span>
+<span class="font-label-sm text-label-sm">Share</span>
+</button>
+<span class="hidden text-label-sm font-label-sm text-tertiary font-semibold ml-2" id="copyToast">Link copied!</span>
+</div>
+</div>
+<!-- Hero Event Masthead -->
+<section class="relative w-full rounded-2xl overflow-hidden mb-space-xl bg-surface-container shadow-sm">
+<div class="relative h-[22rem] sm:h-[26rem] w-full">
+<img class="w-full h-full object-cover" data-alt="Dynamic wide-angle shot of university students coding together during a vibrant national hackathon in a modern glass atrium, neon violet ambient accents, high energy collaboration, ambient stage lighting, professional documentary photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqmvsvdqKKnjutzB8tijdbpVCmqHn4wzZ7cO7r56j3vvVzWKCmMfg0sR1kCm0dNoE_ZgAg639Fu1QJDm5w1PpimAMvZ4eZ7087Bzc9C3_T8PqXS1Iv0MA4rFpbD8--OsQQcLZAKPodLiE7Fv9T7GbLUt1ypD7JXEfcIcD_cHgN38w1J1JMwikUMcFkKeb_UKongtKwlXnfHQjnfwJL5GqfopzFCKxLkY-n-c4i_YK0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface via-on-surface/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 right-0 p-space-lg sm:p-space-xl flex flex-col gap-space-md">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-3 py-1 rounded-full bg-primary text-on-primary font-label-sm text-label-sm flex items-center gap-1 shadow-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-surface-bright animate-ping"></span>
+            Hackathon
+          </span>
+<span class="px-3 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur text-on-surface font-label-sm text-label-sm">
+            In-Person
+          </span>
+<span class="px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold">
+            Cash Prize ₹1,00,000
+          </span>
+<span class="px-3 py-1 rounded-full bg-tertiary-container text-on-tertiary-container font-label-sm text-label-sm">
+            Official Certification
+          </span>
+</div>
+<div>
+<h1 class="font-headline-lg text-headline-lg sm:text-[2.5rem] sm:leading-[3rem] text-surface font-bold tracking-tight max-w-4xl">
+            HackNova 2025: 36-Hour National Flagship Hackathon
+          </h1>
+<div class="flex flex-wrap items-center gap-y-2 gap-x-space-md mt-space-sm text-surface-variant font-label-md text-label-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-tertiary-fixed">domain</span>
+<span>Organized by <strong class="text-surface font-semibold">ACM Student Chapter &amp; Tech Council</strong></span>
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed ml-0.5" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<span class="hidden sm:inline text-outline-variant">•</span>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed">calendar_today</span>
+<span>Oct 24 - 26, 2025 (36 Hours)</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Two Column Core Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<!-- Left Column: Rich Content & Schedule -->
+<div class="lg:col-span-8 flex flex-col gap-space-xl min-w-0">
+<!-- Quick Metric Tiles Bento -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-md">
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col">
+<span class="text-outline font-label-sm text-label-sm uppercase tracking-wider">Format</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold mt-1">36 Hours</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm">Non-stop sprint</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col">
+<span class="text-outline font-label-sm text-label-sm uppercase tracking-wider">Team Size</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold mt-1">2 - 4 Members</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm">Inter-college allowed</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col">
+<span class="text-outline font-label-sm text-label-sm uppercase tracking-wider">Total Pool</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold mt-1">₹1,00,000</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm">+ API credits</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col">
+<span class="text-outline font-label-sm text-label-sm uppercase tracking-wider">Accreditation</span>
+<span class="font-headline-sm text-headline-sm text-tertiary font-bold mt-1">Tier-1 ACM</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm">National recognition</span>
+</div>
+</div>
+<!-- About Section -->
+<section class="p-space-lg bg-surface-container-lowest rounded-2xl shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[24px]">terminal</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">About the Hackathon</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          HackNova 2025 stands as the premier inter-university product hackathon, converging over 200 passionate student developers, designers, and innovators under one roof. Over the span of 36 hours, teams will prototype real-world solutions tackling high-impact problem tracks vetted by campus leadership and tech industry partners.
+        </p>
+<!-- Problem Tracks Grid -->
+<h3 class="font-label-md text-label-md text-on-surface font-semibold uppercase tracking-wider mt-space-xs">Problem Tracks</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors flex gap-space-sm items-start">
+<div class="p-2 rounded-lg bg-primary-fixed text-on-primary-fixed">
+<span class="material-symbols-outlined text-[20px]">neurology</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md font-bold text-on-surface">Agentic AI &amp; LLMs</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Autonomous agents, campus retrieval engines, and verifiable localized models.</p>
+</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors flex gap-space-sm items-start">
+<div class="p-2 rounded-lg bg-secondary-fixed text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[20px]">token</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md font-bold text-on-surface">Web3 &amp; Digital Identity</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Decentralized micro-credentials, tamper-evident degree verification, and DAO tooling.</p>
+</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors flex gap-space-sm items-start">
+<div class="p-2 rounded-lg bg-tertiary-fixed text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[20px]">energy_savings_leaf</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md font-bold text-on-surface">Smart Campus &amp; IoT</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Predictive resource usage, smart lab scheduling, and edge hardware deployment.</p>
+</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors flex gap-space-sm items-start">
+<div class="p-2 rounded-lg bg-surface-container-highest text-on-surface">
+<span class="material-symbols-outlined text-[20px]">medical_services</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md font-bold text-on-surface">HealthTech &amp; Well-being</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Student psychiatric screening assistants, emergency SOS relays, and accessible tools.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Event Schedule Timeline -->
+<section class="p-space-lg bg-surface-container-lowest rounded-2xl shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[24px]">schedule</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Timeline &amp; Schedule</h2>
+</div>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant">IST (UTC+5:30)</span>
+</div>
+<div class="flex flex-col gap-space-lg mt-space-xs">
+<!-- Day 1 -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="px-2.5 py-0.5 rounded-md bg-primary text-on-primary font-label-sm text-label-sm font-bold">DAY 1</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">Friday, Oct 24 • Kick-Off</span>
+</div>
+<div class="pl-4 ml-3 bg-gradient-to-b from-primary/30 to-transparent flex flex-col gap-space-md py-2">
+<div class="flex items-start gap-space-md">
+<span class="font-label-sm text-label-sm text-outline font-semibold w-16 pt-0.5">05:00 PM</span>
+<div>
+<h4 class="font-label-md text-label-md font-bold text-on-surface">Registration &amp; Swag Bag Check-in</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Badge verification at the APJ Atrium desk. Hardware check-out opens.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<span class="font-label-sm text-label-sm text-outline font-semibold w-16 pt-0.5">07:00 PM</span>
+<div>
+<h4 class="font-label-md text-label-md font-bold text-on-surface">Opening Keynote &amp; Track Reveal</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Address by guest engineering directors and problem matrix unveiling.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<span class="font-label-sm text-label-sm text-primary font-bold w-16 pt-0.5">08:00 PM</span>
+<div>
+<h4 class="font-label-md text-label-md font-bold text-primary">Hacking Clock Officially Commences!</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">36-hour timer started. Dinner buffet served in the Innovation Commons.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Day 2 -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="px-2.5 py-0.5 rounded-md bg-secondary text-on-secondary font-label-sm text-label-sm font-bold">DAY 2</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">Saturday, Oct 25 • Build &amp; Review</span>
+</div>
+<div class="pl-4 ml-3 bg-gradient-to-b from-secondary/30 to-transparent flex flex-col gap-space-md py-2">
+<div class="flex items-start gap-space-md">
+<span class="font-label-sm text-label-sm text-outline font-semibold w-16 pt-0.5">10:00 AM</span>
+<div>
+<h4 class="font-label-md text-label-md font-bold text-on-surface">Mentorship Sprint Round 1</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">1-on-1 code reviews and pitch steering with visiting industry leads.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<span class="font-label-sm text-label-sm text-outline font-semibold w-16 pt-0.5">04:30 PM</span>
+<div>
+<h4 class="font-label-md text-label-md font-bold text-on-surface">Mid-Point Milestones &amp; Architecture Check</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Mandatory commit push to GitHub event repository.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<span class="font-label-sm text-label-sm text-outline font-semibold w-16 pt-0.5">11:30 PM</span>
+<div>
+<h4 class="font-label-md text-label-md font-bold text-on-surface">Midnight Pizza &amp; Lightning Mini-Games</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Quick break with trivia, energy boosters, and fun prizes.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Day 3 -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="px-2.5 py-0.5 rounded-md bg-tertiary text-on-tertiary font-label-sm text-label-sm font-bold">DAY 3</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">Sunday, Oct 26 • Evaluation</span>
+</div>
+<div class="pl-4 ml-3 bg-gradient-to-b from-tertiary/30 to-transparent flex flex-col gap-space-md py-2">
+<div class="flex items-start gap-space-md">
+<span class="font-label-sm text-label-sm text-error font-bold w-16 pt-0.5">08:00 AM</span>
+<div>
+<h4 class="font-label-md text-label-md font-bold text-error">Code Freeze &amp; Portal Submissions</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Submissions locked on Devpost/CampusConnect portal.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<span class="font-label-sm text-label-sm text-outline font-semibold w-16 pt-0.5">11:00 AM</span>
+<div>
+<h4 class="font-label-md text-label-md font-bold text-on-surface">Grand Stage Pitches (Top 10 Finalists)</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">5-minute live demo + 3-minute Q&amp;A in front of the judging panel.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<span class="font-label-sm text-label-sm text-tertiary font-bold w-16 pt-0.5">02:30 PM</span>
+<div>
+<h4 class="font-label-md text-label-md font-bold text-on-surface">Awards Ceremony &amp; Prize Distribution</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Cheque handouts, internships extended, and closing networking dinner.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Key Speakers & Judges -->
+<section class="p-space-lg bg-surface-container-lowest rounded-2xl shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[24px]">stars</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Judges &amp; Tech Mentors</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Direct feedback from staff engineers and enterprise founders.</p>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md mt-space-xs">
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col items-center text-center">
+<img class="w-20 h-20 rounded-full object-cover shadow-sm mb-space-sm" data-alt="Close-up professional portrait of a south asian female engineering lead with smart casual tech attire and natural friendly smile against minimalist tech studio backdrop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9j578iblwbs6nawKxmB82N4YHXQsCH7fAg96BqF-lotxXE5bU436CaORY8XTNx1j1MN0y8W_IscKMySGUK1goowHk2BJEc-s-7i-LYXbrSvDWsl3cQkmEDxKWraIx6eApBcnJZD8cOHJYgH66pFdBz97sHQ3PQHV3MuZ_QjEWUz2rv5cMaZB40pfQGfErmdMqTTcKuJ5kGX3KEi0w0q7A1YHbZBV8FNPi-vAs2Iqo"/>
+<h4 class="font-label-md text-label-md font-bold text-on-surface">Dr. Kavita Mohan</h4>
+<span class="font-body-sm text-body-sm text-primary font-semibold">Staff Solutions Architect</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant mt-0.5">Google Cloud Platforms</span>
+<div class="flex items-center gap-1 mt-3 px-2 py-0.5 bg-surface-container rounded-full text-[11px] text-on-surface-variant font-medium">
+<span class="material-symbols-outlined text-[14px]">psychology</span> AI Track Lead
+            </div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col items-center text-center">
+<img class="w-20 h-20 rounded-full object-cover shadow-sm mb-space-sm" data-alt="Studio portrait of a young dynamic male tech product builder with stylish spectacles smiling confidently in a modern co-working environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0EsUBuTAs1xFPcHO0SQhxnZ7z3K_gGvpQwu2GdVyDt19_cICWgP6BjMtTIHGHCdZ5RNdz2CNIYB8yaZ9PzAQQz5inydqe0-HS49yhr7J4JjoMClSW1lxvS46uGlMsnERcgjd2L2CFbQCQJtsV7QOweqdtFvbkpJGIG5zIcfFj0riURfpjzfGN9yz2wg47cK3TL-ovxb1b5fOX9KZO1awxOLJ_CK0uQvYx0hdA_wlF"/>
+<h4 class="font-label-md text-label-md font-bold text-on-surface">Rohan Sen</h4>
+<span class="font-body-sm text-body-sm text-primary font-semibold">Principal Engineer</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant mt-0.5">Razorpay Payments Suite</span>
+<div class="flex items-center gap-1 mt-3 px-2 py-0.5 bg-surface-container rounded-full text-[11px] text-on-surface-variant font-medium">
+<span class="material-symbols-outlined text-[14px]">account_balance_wallet</span> Fintech Judge
+            </div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col items-center text-center">
+<img class="w-20 h-20 rounded-full object-cover shadow-sm mb-space-sm" data-alt="Professional headshot of a female software architect with short hair against an indigo tinted ambient background smiling with confidence" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaXtWOoSI_xWAiGIdyYLYkp9-qOhwaJBLgN3v0eTeXFdwy4HHTfrs1OvekxA7XpaAmeqIncEEj0RftqtAU_p0GoXrA7lRTMMHzCS1bHVDBM37ZukhMs9tyesn5n7eBNDM-tc4MtGxyZZzTUGzvWByNCY1Sxh0BXh6ZYCvDn-Tu6shtOKNMzlc8jovSqwI5LoaWbmhZ8j-CZ6E_mkMxE23ioaK9FsJIVmLh7nAOlBKF"/>
+<h4 class="font-label-md text-label-md font-bold text-on-surface">Meera Narang</h4>
+<span class="font-body-sm text-body-sm text-primary font-semibold">Founding Core Member</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant mt-0.5">Open Source Guild Global</span>
+<div class="flex items-center gap-1 mt-3 px-2 py-0.5 bg-surface-container rounded-full text-[11px] text-on-surface-variant font-medium">
+<span class="material-symbols-outlined text-[14px]">code</span> Web3 Mentor
+            </div>
+</div>
+</div>
+</section>
+<!-- Rules & Eligibility -->
+<section class="p-space-lg bg-surface-container-lowest rounded-2xl shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[24px]">gavel</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Rules &amp; Eligibility</h2>
+</div>
+<ul class="flex flex-col gap-space-sm font-body-md text-body-md text-on-surface-variant">
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">check_circle</span>
+<span><strong>Team Structure:</strong> Teams must consist of 2 to 4 members. Inter-institutional teams from different universities or branches are fully permitted.</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">check_circle</span>
+<span><strong>Identity Verification:</strong> Every participant must display a valid student physical ID card alongside their government photo ID during check-in.</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">check_circle</span>
+<span><strong>Original Work:</strong> All repositories must be initialized after 08:00 PM on Day 1. Pre-built entire templates or cloned solutions will result in immediate disqualification. Open-source libraries are permitted.</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">check_circle</span>
+<span><strong>Campus Code of Conduct:</strong> Adherence to ACM’s anti-harassment policy is strict. Zero tolerance for disruptive behavior in sleeping zones or labs.</span>
+</li>
+</ul>
+</section>
+<!-- Venue Information & Interactive Map -->
+<section class="p-space-lg bg-surface-container-lowest rounded-2xl shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[24px]">pin_drop</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Venue &amp; Logistics</h2>
+</div>
+<div class="p-space-md bg-surface-container-low rounded-xl flex flex-col sm:flex-row justify-between sm:items-center gap-space-sm">
+<div>
+<h3 class="font-label-md text-label-md font-bold text-on-surface">APJ Abdul Kalam Complex</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">CS Block Atrium &amp; 3rd Floor Innovation Lab, North Campus</p>
+</div>
+<a class="flex items-center gap-1 font-label-sm text-label-sm text-primary font-bold hover:underline" href="https://maps.google.com" rel="noopener" target="_blank">
+            Open in Google Maps <span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+</div>
+<!-- Google Map Container -->
+<div class="w-full h-64 bg-cover bg-center rounded-xl overflow-hidden shadow-inner relative flex items-center justify-center" data-location="Dr. APJ Abdul Kalam Tech Park, University Campus" style="background-image: url('https://www.gstatic.com/labs-code/stitch/stitch-placeholder-300x300.svg')">
+<div class="bg-surface-container-lowest/90 backdrop-blur px-space-md py-space-sm rounded-lg shadow-sm flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[22px]">location_on</span>
+<div class="text-left">
+<span class="font-label-sm text-label-sm font-bold text-on-surface block">APJ Kalam Innovation Lab</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Gate 4 Entrance (24x7 Security Open)</span>
+</div>
+</div>
+</div>
+<!-- Logistics Bento -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md pt-space-xs">
+<div class="p-space-md bg-surface-container-low rounded-xl flex gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[22px]">directions_car</span>
+<div>
+<h4 class="font-label-md text-label-md font-bold text-on-surface">Visitor Parking</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Complimentary multi-level car and bike parking available behind Building C for all pass-holders.</p>
+</div>
+</div>
+<div class="p-space-md bg-surface-container-low rounded-xl flex gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[22px]">wifi</span>
+<div>
+<h4 class="font-label-md text-label-md font-bold text-on-surface">High-Speed Wi-Fi</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Dedicated SSID <code class="font-mono bg-surface-container px-1 py-0.5 rounded text-[11px] text-on-surface">HackNova-5GHz</code> with 1 Gbps symmetric fiber and LAN ports at desks.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Accordion -->
+<section class="p-space-lg bg-surface-container-lowest rounded-2xl shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[24px]">quiz</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Frequently Asked Questions</h2>
+</div>
+<div class="flex flex-col gap-space-xs" id="faqGroup">
+<!-- Item 1 -->
+<div class="rounded-xl bg-surface-container-low overflow-hidden">
+<button class="faq-toggle w-full p-space-md flex items-center justify-between text-left font-label-md text-label-md font-bold text-on-surface hover:bg-surface-container transition-colors" data-target="faq1">
+<span>Can I register individually if I don't have a team yet?</span>
+<span class="material-symbols-outlined text-outline transition-transform duration-200 transform faq-chevron">expand_more</span>
+</button>
+<div class="hidden px-space-md pb-space-md font-body-sm text-body-sm text-on-surface-variant" id="faq1">
+              Yes, absolutely! You can complete your individual registration now. We will host an official pre-event Team Mixer channel on Discord 48 hours prior, and a physical team formation booth during Friday registration.
+            </div>
+</div>
+<!-- Item 2 -->
+<div class="rounded-xl bg-surface-container-low overflow-hidden">
+<button class="faq-toggle w-full p-space-md flex items-center justify-between text-left font-label-md text-label-md font-bold text-on-surface hover:bg-surface-container transition-colors" data-target="faq2">
+<span>Are food, beverages, and sleeping arrangements provided?</span>
+<span class="material-symbols-outlined text-outline transition-transform duration-200 transform faq-chevron">expand_more</span>
+</button>
+<div class="hidden px-space-md pb-space-md font-body-sm text-body-sm text-on-surface-variant" id="faq2">
+              All 5 major meals (dinners, breakfasts, lunches), midnight snacks, and round-the-clock coffee/energy drinks are fully covered by your delegate pass. Segregated resting lounges with recliners and mattresses are arranged in Block B.
+            </div>
+</div>
+<!-- Item 3 -->
+<div class="rounded-xl bg-surface-container-low overflow-hidden">
+<button class="faq-toggle w-full p-space-md flex items-center justify-between text-left font-label-md text-label-md font-bold text-on-surface hover:bg-surface-container transition-colors" data-target="faq3">
+<span>What is the registration cancellation and refund policy?</span>
+<span class="material-symbols-outlined text-outline transition-transform duration-200 transform faq-chevron">expand_more</span>
+</button>
+<div class="hidden px-space-md pb-space-md font-body-sm text-body-sm text-on-surface-variant" id="faq3">
+              Full 100% refund is processed automatically if canceled via your CampusConnect dashboard up to 7 days before the event (Oct 17, 11:59 PM). Due to customized swag procurement, refunds cannot be honored after this deadline.
+            </div>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Sticky Booking & Razorpay Checkout Card -->
+<div class="lg:col-span-4 sticky top-20 flex flex-col gap-space-lg">
+<!-- Primary Booking Container -->
+<div class="p-space-lg bg-surface-container-lowest rounded-2xl shadow-md flex flex-col gap-space-md">
+<!-- Pricing Header -->
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Access Pass</span>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-headline-lg text-headline-lg text-on-surface font-extrabold" id="priceDisplay">₹299</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">INR / person</span>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold">
+            Delegate Ticket
+          </span>
+</div>
+<!-- Institutional Free ACM Toggle -->
+<div class="p-space-sm bg-surface-container-low rounded-xl flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">badge</span>
+<div class="flex flex-col text-left">
+<span class="font-label-sm text-label-sm font-semibold text-on-surface">ACM Member Pass</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Institutional Waiver</span>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" id="acmToggle" type="checkbox"/>
+<div class="w-10 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:border-gray-300 after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<!-- Scarcity Meter & Countdown -->
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-on-surface font-semibold flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-error animate-pulse"></span>
+              Only 16 seats left!
+            </span>
+<span class="text-outline font-medium">184 / 200 Filled</span>
+</div>
+<!-- Progress Bar Meter -->
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-gradient-to-r from-primary via-secondary to-error rounded-full" style="width: 92%;"></div>
+</div>
+<!-- Real-time dynamic countdown -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center justify-center gap-space-sm text-on-surface font-mono text-label-sm font-bold mt-space-xs">
+<span class="material-symbols-outlined text-[18px] text-secondary">timer</span>
+<span>Registration closes in: <span class="text-primary font-bold">03d : 14h : 22m</span></span>
+</div>
+</div>
+<!-- Included Perks Checklist -->
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<span class="font-label-sm text-label-sm text-outline font-semibold uppercase tracking-wider">Perks Included</span>
+<div class="flex items-center gap-space-xs font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span>Official Hacker Swag Kit (T-Shirt, Stickers)</span>
+</div>
+<div class="flex items-center gap-space-xs font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">restaurant</span>
+<span>5 Full Meals, Snacks &amp; Midnight Munchies</span>
+</div>
+<div class="flex items-center gap-space-xs font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">workspace_premium</span>
+<span>Accredited Participation NFT &amp; Certificate</span>
+</div>
+<div class="flex items-center gap-space-xs font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">local_cafe</span>
+<span>24/7 RedBull, Hot Coffee &amp; Energy Fuel</span>
+</div>
+</div>
+<!-- Primary CTA Triggering Razorpay Modal -->
+<button class="w-full mt-space-sm py-3 px-space-md rounded-xl bg-primary hover:bg-primary-container text-on-primary font-headline-sm text-label-md font-bold shadow-md hover:shadow-lg transition-all active:scale-[0.99] flex items-center justify-center gap-space-xs" id="openCheckoutBtn">
+<span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+<span id="ctaBtnText">Proceed to Register (₹299)</span>
+</button>
+<div class="flex items-center justify-center gap-2 text-outline font-body-sm text-[11px] text-center">
+<span class="material-symbols-outlined text-[14px]">lock</span>
+<span>End-to-End Encrypted 256-Bit SSL Checkout</span>
+</div>
+</div>
+<!-- Organizer Contact Card -->
+<div class="p-space-md bg-surface-container-lowest rounded-2xl shadow-sm flex flex-col gap-space-sm">
+<h3 class="font-label-md text-label-md font-bold text-on-surface">Need Help with Registration?</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">The student steering committee is available for instant query resolution.</p>
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<a class="flex items-center gap-space-xs text-on-surface hover:text-primary transition-colors font-body-sm text-body-sm" href="mailto:hacknova@campusconnect.edu">
+<span class="material-symbols-outlined text-[18px] text-outline">mail</span>
+<span>hacknova@campusconnect.edu</span>
+</a>
+<a class="flex items-center gap-space-xs text-on-surface hover:text-primary transition-colors font-body-sm text-body-sm" href="tel:+919876543210">
+<span class="material-symbols-outlined text-[18px] text-outline">call</span>
+<span>+91 (080) 2345-6789 (10 AM - 7 PM)</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Embedded Razorpay Checkout Modal Dialog Backdrop -->
+<div class="fixed inset-0 z-50 hidden flex items-center justify-center p-space-md bg-inverse-surface/60 backdrop-blur-sm" id="checkoutModal">
+<div class="w-full max-w-md bg-surface-container-lowest rounded-2xl shadow-2xl overflow-hidden animate-in fade-in zoom-in-95 duration-200">
+<!-- Razorpay Header Bar -->
+<div class="bg-primary p-space-md text-on-primary flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<div class="w-8 h-8 rounded-lg bg-surface-bright/20 flex items-center justify-center font-bold text-on-primary">
+            ₹
+          </div>
+<div>
+<h4 class="font-label-md text-label-md font-bold text-on-primary leading-tight">Razorpay Secure Checkout</h4>
+<span class="font-body-sm text-[11px] text-on-primary-container">CampusConnect Merchant ID: CC-74892</span>
+</div>
+</div>
+<button class="p-1 rounded-lg hover:bg-surface-bright/20 transition-colors text-on-primary" id="closeModalBtn">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Modal Body -->
+<div class="p-space-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-sm border-b border-surface-container">
+<div>
+<span class="font-label-sm text-label-sm text-outline">Item</span>
+<h5 class="font-label-md text-label-md font-bold text-on-surface">HackNova '25 Delegate Pass</h5>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-outline">Total Due</span>
+<h5 class="font-headline-sm text-headline-sm font-bold text-primary" id="modalTotalDisplay">₹299.00</h5>
+</div>
+</div>
+<!-- Student Delegate Form Mini -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold" for="studentName">Participant Full Name</label>
+<input class="w-full h-10 px-3 rounded-lg bg-surface-container-low font-body-sm text-body-sm text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" id="studentName" placeholder="Enter student name" type="text" value="Alex Rivera"/>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold" for="studentId">Campus Registration / Roll No.</label>
+<input class="w-full h-10 px-3 rounded-lg bg-surface-container-low font-body-sm text-body-sm text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" id="studentId" placeholder="e.g. 2023-CS-101" type="text" value="2022-CSE-094"/>
+</div>
+<!-- Payment Method Tabs -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-outline font-semibold uppercase tracking-wider">Select Payment Method</span>
+<div class="grid grid-cols-2 gap-space-xs">
+<button class="pay-option p-2 rounded-xl bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold flex items-center justify-center gap-1.5 ring-2 ring-primary" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">qr_code_2</span>
+<span>UPI / QR</span>
+</button>
+<button class="pay-option p-2 rounded-xl bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm font-semibold flex items-center justify-center gap-1.5 hover:bg-surface-container" type="button">
+<span class="material-symbols-outlined text-[18px]">credit_card</span>
+<span>Cards</span>
+</button>
+<button class="pay-option p-2 rounded-xl bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm font-semibold flex items-center justify-center gap-1.5 hover:bg-surface-container" type="button">
+<span class="material-symbols-outlined text-[18px]">account_balance</span>
+<span>NetBanking</span>
+</button>
+<button class="pay-option p-2 rounded-xl bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm font-semibold flex items-center justify-center gap-1.5 hover:bg-surface-container" type="button">
+<span class="material-symbols-outlined text-[18px]">account_balance_wallet</span>
+<span>Wallets</span>
+</button>
+</div>
+</div>
+<!-- Instant UPI Quick Options -->
+<div class="p-space-sm rounded-xl bg-surface-container-low flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Supported UPI Apps</span>
+<span class="text-tertiary font-bold">Fast Approval</span>
+</div>
+<div class="flex items-center justify-around py-1 text-on-surface font-label-sm text-label-sm font-semibold">
+<div class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-emerald-500"></span> GPay</div>
+<div class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-indigo-500"></span> PhonePe</div>
+<div class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-cyan-500"></span> Paytm</div>
+<div class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-amber-500"></span> BHIM</div>
+</div>
+</div>
+<!-- Success Toast container within modal -->
+<div class="hidden p-space-sm rounded-lg bg-tertiary-fixed text-on-tertiary-fixed text-center font-label-md text-label-md font-bold" id="paymentSuccessNotice">
+          🎉 Registration &amp; Pass Confirmed! Redirecting to ticket...
+        </div>
+<!-- Trigger Pay -->
+<button class="w-full py-3 rounded-xl bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md font-bold shadow-md transition-all active:scale-95 flex items-center justify-center gap-2" id="completePaymentBtn">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+<span id="submitPayBtnLabel">Pay ₹299.00 via Razorpay</span>
+</button>
+<!-- Trust Badges -->
+<div class="flex items-center justify-center gap-space-sm pt-space-xs text-outline font-body-sm text-[11px]">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-tertiary">verified_user</span> PCI-DSS Compliant</span>
+<span>•</span>
+<span>100% Secure Transaction</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive JavaScript Logic -->
+<script>
+    (function () {
+      // Accordion interactive toggle
+      const faqButtons = document.querySelectorAll('.faq-toggle');
+      faqButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const targetId = btn.getAttribute('data-target');
+          const panel = document.getElementById(targetId);
+          const icon = btn.querySelector('.faq-chevron');
+          const isHidden = panel.classList.contains('hidden');
+          
+          // Collapse all others
+          document.querySelectorAll('#faqGroup > div > div').forEach(p => p.classList.add('hidden'));
+          document.querySelectorAll('.faq-chevron').forEach(i => i.classList.remove('rotate-180'));
+          
+          if (isHidden) {
+            panel.classList.remove('hidden');
+            icon.classList.add('rotate-180');
+          }
+        });
+      });
+
+      // ACM Member toggle calculation
+      const acmToggle = document.getElementById('acmToggle');
+      const priceDisplay = document.getElementById('priceDisplay');
+      const ctaBtnText = document.getElementById('ctaBtnText');
+      const modalTotalDisplay = document.getElementById('modalTotalDisplay');
+      const submitPayBtnLabel = document.getElementById('submitPayBtnLabel');
+
+      acmToggle.addEventListener('change', (e) => {
+        if (e.target.checked) {
+          priceDisplay.textContent = 'FREE';
+          ctaBtnText.textContent = 'Claim Institutional Pass (Free)';
+          modalTotalDisplay.textContent = '₹0.00';
+          submitPayBtnLabel.textContent = 'Confirm Free Registration';
+        } else {
+          priceDisplay.textContent = '₹299';
+          ctaBtnText.textContent = 'Proceed to Register (₹299)';
+          modalTotalDisplay.textContent = '₹299.00';
+          submitPayBtnLabel.textContent = 'Pay ₹299.00 via Razorpay';
+        }
+      });
+
+      // Bookmark action feedback
+      const bookmarkBtn = document.getElementById('bookmarkBtn');
+      const bookmarkIcon = document.getElementById('bookmarkIcon');
+      const bookmarkText = document.getElementById('bookmarkText');
+      let bookmarked = false;
+      bookmarkBtn.addEventListener('click', () => {
+        bookmarked = !bookmarked;
+        if (bookmarked) {
+          bookmarkIcon.textContent = 'bookmark';
+          bookmarkIcon.style.fontVariationSettings = "'FILL' 1";
+          bookmarkText.textContent = 'Saved';
+        } else {
+          bookmarkIcon.textContent = 'bookmark_border';
+          bookmarkIcon.style.fontVariationSettings = "'FILL' 0";
+          bookmarkText.textContent = 'Save Event';
+        }
+      });
+
+      // Share button copy link
+      const shareBtn = document.getElementById('shareBtn');
+      const copyToast = document.getElementById('copyToast');
+      shareBtn.addEventListener('click', () => {
+        navigator.clipboard?.writeText(window.location.href);
+        copyToast.classList.remove('hidden');
+        setTimeout(() => {
+          copyToast.classList.add('hidden');
+        }, 2200);
+      });
+
+      // Modal handling
+      const openCheckoutBtn = document.getElementById('openCheckoutBtn');
+      const checkoutModal = document.getElementById('checkoutModal');
+      const closeModalBtn = document.getElementById('closeModalBtn');
+      const completePaymentBtn = document.getElementById('completePaymentBtn');
+      const paymentSuccessNotice = document.getElementById('paymentSuccessNotice');
+
+      openCheckoutBtn.addEventListener('click', () => {
+        checkoutModal.classList.remove('hidden');
+      });
+
+      closeModalBtn.addEventListener('click', () => {
+        checkoutModal.classList.add('hidden');
+      });
+
+      checkoutModal.addEventListener('click', (e) => {
+        if (e.target === checkoutModal) {
+          checkoutModal.classList.add('hidden');
+        }
+      });
+
+      // Payment option toggle simulation
+      const payOptions = document.querySelectorAll('.pay-option');
+      payOptions.forEach(opt => {
+        opt.addEventListener('click', () => {
+          payOptions.forEach(o => {
+            o.classList.remove('ring-2', 'ring-primary', 'bg-surface-container', 'text-on-surface');
+            o.classList.add('bg-surface-container-low', 'text-on-surface-variant');
+          });
+          opt.classList.remove('bg-surface-container-low', 'text-on-surface-variant');
+          opt.classList.add('ring-2', 'ring-primary', 'bg-surface-container', 'text-on-surface');
+        });
+      });
+
+      completePaymentBtn.addEventListener('click', () => {
+        completePaymentBtn.disabled = true;
+        completePaymentBtn.classList.add('opacity-75');
+        completePaymentBtn.innerHTML = '<span class="material-symbols-outlined animate-spin text-[18px]">progress_activity</span> Processing Gateway...';
+        
+        setTimeout(() => {
+          paymentSuccessNotice.classList.remove('hidden');
+          setTimeout(() => {
+            checkoutModal.classList.add('hidden');
+            completePaymentBtn.disabled = false;
+            completePaymentBtn.classList.remove('opacity-75');
+            completePaymentBtn.innerHTML = '<span class="material-symbols-outlined text-[18px]">check_circle</span> Pass Issued';
+            openCheckoutBtn.innerHTML = '<span class="material-symbols-outlined text-[20px]">check_circle</span> <span>Registered &amp; Confirmed</span>';
+            openCheckoutBtn.classList.remove('bg-primary');
+            openCheckoutBtn.classList.add('bg-emerald-600');
+          }, 1500);
+        }, 1200);
+      });
+
+    })();
+  </script>
+</div></main></div></body></html>

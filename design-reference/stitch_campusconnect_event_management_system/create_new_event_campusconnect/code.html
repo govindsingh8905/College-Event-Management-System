@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-secondary-fixed-variant": "#2f2ebe", "on-primary": "#ffffff", "tertiary-fixed-dim": "#89ceff", "outline": "#777587", "tertiary-fixed": "#c9e6ff", "on-tertiary-container": "#b8e0ff", "primary-fixed": "#e2dfff", "outline-variant": "#c7c4d8", "surface-bright": "#faf8ff", "on-secondary-container": "#fffbff", "inverse-primary": "#c3c0ff", "on-background": "#131b2e", "secondary-fixed": "#e1e0ff", "on-tertiary": "#ffffff", "secondary-fixed-dim": "#c0c1ff", "error": "#ba1a1a", "on-tertiary-fixed-variant": "#004c6e", "primary-fixed-dim": "#c3c0ff", "error-container": "#ffdad6", "inverse-surface": "#283044", "on-primary-container": "#dad7ff", "surface-container-lowest": "#ffffff", "on-secondary-fixed": "#07006c", "on-error": "#ffffff", "secondary": "#4648d4", "on-tertiary-fixed": "#001e2f", "surface-container-low": "#f2f3ff", "secondary-container": "#6063ee", "primary-container": "#4f46e5", "surface-tint": "#4d44e3", "inverse-on-surface": "#eef0ff", "on-primary-fixed": "#0f0069", "on-error-container": "#93000a", "primary": "#3525cd", "surface-container": "#eaedff", "on-primary-fixed-variant": "#3323cc", "on-surface": "#131b2e", "surface-dim": "#d2d9f4", "surface-container-high": "#e2e7ff", "on-secondary": "#ffffff", "surface-container-highest": "#dae2fd", "surface-variant": "#dae2fd", "background": "#faf8ff", "tertiary-container": "#006693", "tertiary": "#004d70", "surface": "#faf8ff", "on-surface-variant": "#464555" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-sm": "0.5rem", "space-xs": "0.25rem", "space-xl": "2rem", "margin": "2rem", "space-md": "1rem", "gutter-mobile": "1rem", "margin-mobile": "1rem", "gutter": "1.5rem", "space-lg": "1.5rem" }, "fontFamily": { "display-hero-mobile": [ "Plus Jakarta Sans" ], "body-md": [ "Inter" ], "body-lg": [ "Inter" ], "headline-sm": [ "Plus Jakarta Sans" ], "stat-counter": [ "Plus Jakarta Sans" ], "headline-lg-mobile": [ "Plus Jakarta Sans" ], "label-md": [ "Inter" ], "body-sm": [ "Inter" ], "headline-md": [ "Plus Jakarta Sans" ], "label-sm": [ "Inter" ], "display-hero": [ "Plus Jakarta Sans" ], "headline-lg": [ "Plus Jakarta Sans" ] }, "fontSize": { "display-hero-mobile": [ "2.25rem", { "lineHeight": "2.75rem", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "body-md": [ "0.875rem", { "lineHeight": "1.375rem", "fontWeight": "400" } ], "body-lg": [ "1.125rem", { "lineHeight": "1.75rem", "fontWeight": "400" } ], "headline-sm": [ "1.25rem", { "lineHeight": "1.75rem", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "stat-counter": [ "2.25rem", { "lineHeight": "2.5rem", "letterSpacing": "-0.03em", "fontWeight": "700" } ], "headline-lg-mobile": [ "1.5rem", { "lineHeight": "2rem", "letterSpacing": "-0.015em", "fontWeight": "600" } ], "label-md": [ "0.875rem", { "lineHeight": "1.25rem", "fontWeight": "500" } ], "body-sm": [ "0.75rem", { "lineHeight": "1.125rem", "fontWeight": "400" } ], "headline-md": [ "1.5rem", { "lineHeight": "2rem", "letterSpacing": "-0.015em", "fontWeight": "600" } ], "label-sm": [ "0.75rem", { "lineHeight": "1rem", "letterSpacing": "0.025em", "fontWeight": "600" } ], "display-hero": [ "3rem", { "lineHeight": "3.5rem", "letterSpacing": "-0.025em", "fontWeight": "700" } ], "headline-lg": [ "2rem", { "lineHeight": "2.5rem", "letterSpacing": "-0.02em", "fontWeight": "700" } ] } } } };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-md z-40 flex items-center justify-between px-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-sm"><img alt="CampusConnect Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrALkhghmuk_jkvKIDBcfMSiYf3n8dsRuTp6-26WmPuhChT7ImOpHDPOV2dFvnPAiaYPyMAWI6NDPvzjGCEioUxfwISWhuGW6ay_rfNea9PAcrq5kHylFY-M2dZbw183eqrsHbFOrWKBxZHV77AYtsUjkselkLDLUegNMpyyGZIZWRw6AxTdIhMA3_EpuHthH6YmIYeHXapOmqPeDA1O0_oHo7wFkmRZMdLl8GxGlS2rBg"/><span class="font-headline-sm text-headline-sm text-on-surface">CampusConnect</span></div><div class="h-5 w-px bg-outline-variant mx-space-xs hidden sm:block"></div><div class="flex items-center gap-space-xs bg-surface-container-low px-space-sm py-1 rounded-full"><span class="material-symbols-outlined text-[18px] text-primary">verified_user</span><select aria-label="Workspace Role Switcher" class="bg-transparent font-label-sm text-label-sm text-on-surface font-semibold focus:outline-none cursor-pointer pr-1"><option selected="" value="student">Student View</option><option value="organizer">Organizer Suite</option><option value="admin">Campus Admin</option></select></div></div><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center bg-surface-container-low px-space-sm py-1.5 rounded-lg w-72 text-on-surface-variant"><span class="material-symbols-outlined text-[18px] mr-space-xs text-outline">search</span><input aria-label="Search campus events and spaces" class="bg-transparent font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none w-full" placeholder="Search events, venues, clubs..." type="text"/><kbd class="font-label-sm text-[10px] bg-surface-container-highest px-1.5 py-0.5 rounded text-on-surface-variant font-medium">⌘K</kbd></div><nav class="hidden xl:flex items-center gap-space-md" data-active-classes="text-primary font-semibold"><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="overview" href="#">Student Hub</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="manage-events" href="#">Organizer Suite</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="admin-dashboard" href="#">Administration</a></nav><div class="flex items-center gap-space-sm"><button aria-label="Notifications" class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 bg-error rounded-full ring-2 ring-surface-container-lowest"></span></button><button aria-label="Campus Support" class="p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">help_outline</span></button><div class="h-5 w-px bg-outline-variant mx-space-xs hidden sm:block"></div><div class="flex items-center gap-space-sm pl-space-xs"><div class="relative"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5HbHWkKkGGqyNGxAs1sBb1L6CJwUJpYL6ZFpX1QKJUcm492etzpMXH_4BdzjyZpm9Xqgeue_u24nuUwRv13fZqez7dQqZBZwDVYDVQLPUd64UdeL9oK8FPb0QMHnoyZpMXskGeZ8uA9b9l2Q96xakhq5vUEDzlD277cGe5U9SLA9F8RM3ZsBvvaG5feYV1haoTR6wwplccwEdOv0BNY8JRhZElnIlSSG6T_dl28W0"/><span class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-emerald-500 rounded-full ring-2 ring-surface-container-lowest"></span></div><div class="hidden sm:flex flex-col text-left"><span class="font-label-sm text-label-sm text-on-surface leading-none">Alex Rivera</span><span class="font-body-sm text-[11px] text-on-surface-variant leading-tight">Class of '26</span></div><span class="material-symbols-outlined text-[18px] text-outline hidden sm:block">expand_more</span></div></div></div></header><aside class="fixed left-0 top-16 bottom-0 w-64 bg-surface-container-lowest z-30 flex flex-col justify-between p-space-md overflow-y-auto shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col gap-space-lg"><div class="flex flex-col gap-space-xs"><span class="font-label-sm text-label-sm uppercase text-outline px-space-sm font-semibold tracking-wider">Student Hub</span><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg"><a class="px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="overview" href="#">Overview</a><a class="px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="explore-events" href="#">Explore Events</a><a class="px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="my-events" href="#">My Events</a><a class="px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="profile" href="#">Profile</a></nav></div><div class="flex flex-col gap-space-xs"><span class="font-label-sm text-label-sm uppercase text-outline px-space-sm font-semibold tracking-wider">Event Organizer</span><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg"><a class="px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="manage-events" href="#">Manage Events</a><a aria-current="page" class="px-space-sm py-2 transition-colors bg-primary-container text-on-primary-container font-semibold rounded-lg" data-path="create-event" href="#">Create Event</a><a class="px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="participants" href="#">Participants</a><a class="px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="attendance" href="#">Attendance</a><a class="px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="reports" href="#">Reports</a></nav></div><div class="flex flex-col gap-space-xs"><span class="font-label-sm text-label-sm uppercase text-outline px-space-sm font-semibold tracking-wider">Administration</span><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg"><a class="px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="admin-dashboard" href="#">Admin Dashboard</a><a class="px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="event-approvals" href="#">Event Approvals</a><a class="px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="student-orgs" href="#">Student Orgs</a><a class="px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="payments" href="#">Payments</a><a class="px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="audit-logs" href="#">Audit Logs</a></nav></div></div><div class="pt-space-md bg-surface-container-low rounded-xl p-space-sm flex flex-col gap-space-xs"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-primary text-[20px]">campaign</span><span class="font-label-md text-label-md text-on-surface font-semibold">Fall Fest 2025</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-snug">Event submissions close Friday 5 PM.</p><a class="font-label-sm text-label-sm text-primary hover:underline font-semibold mt-1" data-path="create-event" href="#">Create Event →</a></div></aside><div class="pl-64"><main class="pt-16 min-h-screen bg-surface w-full px-space-xl py-space-lg"><div class="flex flex-col w-full pb-16">
+<!-- Top Visual Banner & Context Meta -->
+<div class="relative overflow-hidden rounded-2xl bg-surface-container-low p-space-lg shadow-sm mb-space-lg">
+<div class="absolute -right-16 -top-16 w-80 h-80 rounded-full bg-primary/5 blur-3xl pointer-events-none"></div>
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md relative z-10">
+<div class="space-y-1">
+<div class="flex items-center gap-space-xs text-primary font-label-sm text-label-sm uppercase tracking-wider">
+<span class="material-symbols-outlined text-[16px]">edit_calendar</span>
+          Organizer Suite / Lifecycle Dispatch
+        </div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Create New Campus Event</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+          Submit your event proposal for Dean and Administration review and automated ticketing activation.
+        </p>
+</div>
+<div class="flex items-center gap-3">
+<button class="px-4 py-2 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container-high transition-colors font-label-md text-label-md flex items-center gap-1.5 shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">draft</span>
+<span>Draft autosaved 2m ago</span>
+</button>
+<button class="px-4 py-2 rounded-lg bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors font-label-md text-label-md" type="button">
+          Discard
+        </button>
+</div>
+</div>
+<!-- Stepper Navigation -->
+<div class="mt-space-lg pt-space-md">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+<!-- Step 1 (Active) -->
+<div class="flex items-center gap-3 bg-surface-container-lowest p-3 rounded-xl shadow-sm">
+<div class="w-8 h-8 rounded-lg bg-primary text-on-primary font-headline-sm text-[14px] flex items-center justify-center font-bold">
+            01
+          </div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-primary font-semibold uppercase tracking-wider">Step 1</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate">Basic Details</span>
+</div>
+<span class="material-symbols-outlined text-primary ml-auto text-[20px]">radio_button_checked</span>
+</div>
+<!-- Step 2 (Completed) -->
+<div class="flex items-center gap-3 bg-surface-container-lowest/80 p-3 rounded-xl">
+<div class="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-800 font-headline-sm text-[14px] flex items-center justify-center font-bold">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-outline font-semibold uppercase tracking-wider">Step 2</span>
+<span class="font-label-md text-label-md text-on-surface font-medium truncate">Date, Time &amp; Venue</span>
+</div>
+<span class="material-symbols-outlined text-emerald-600 ml-auto text-[20px]">check_circle</span>
+</div>
+<!-- Step 3 (Upcoming) -->
+<div class="flex items-center gap-3 bg-surface-container-low/70 p-3 rounded-xl opacity-80">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant font-headline-sm text-[14px] flex items-center justify-center font-bold">
+            03
+          </div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-outline font-semibold uppercase tracking-wider">Step 3</span>
+<span class="font-label-md text-label-md text-on-surface-variant font-medium truncate">Ticketing &amp; Capacity</span>
+</div>
+</div>
+<!-- Step 4 (Upcoming) -->
+<div class="flex items-center gap-3 bg-surface-container-low/70 p-3 rounded-xl opacity-80">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant font-headline-sm text-[14px] flex items-center justify-center font-bold">
+            04
+          </div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-outline font-semibold uppercase tracking-wider">Step 4</span>
+<span class="font-label-md text-label-md text-on-surface-variant font-medium truncate">Review &amp; Submit</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Form Workflow Layout: 2 Columns on Desktop -->
+<form class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg" id="create-event-form" onsubmit="event.preventDefault();">
+<!-- Main Form Fields Column (8 Cols) -->
+<div class="lg:col-span-8 flex flex-col gap-space-lg">
+<!-- Section 1: Event Identity & Basic Info -->
+<section class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm space-y-space-md">
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-2.5">
+<div class="w-7 h-7 rounded-md bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">badge</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">1. Event Identity &amp; Basic Info</h2>
+</div>
+<span class="font-label-sm text-label-sm bg-surface-container px-2.5 py-1 rounded-full text-primary font-semibold">Mandatory</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Event Title -->
+<div class="md:col-span-2 flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold flex items-center justify-between" for="event-title">
+<span>Event Title <span class="text-error">*</span></span>
+<span class="font-body-sm text-body-sm text-outline">Max 90 chars</span>
+</label>
+<input class="w-full h-10 px-3.5 bg-surface-container-low rounded-lg text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_2px_#3525cd] transition-all" id="event-title" placeholder="e.g., HackNova 2025: Autonomous AI Sprint" required="" type="text" value="HackNova 2025: Autonomous AI Sprint"/>
+</div>
+<!-- Category Dropdown -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="event-category">
+              Primary Category <span class="text-error">*</span>
+</label>
+<div class="relative">
+<select class="w-full h-10 px-3.5 pr-10 bg-surface-container-low rounded-lg text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_2px_#3525cd] appearance-none cursor-pointer transition-all" id="event-category">
+<option selected="" value="hackathon">Hackathon</option>
+<option value="technical">Technical</option>
+<option value="cultural">Cultural</option>
+<option value="sports">Sports</option>
+<option value="workshop">Workshop</option>
+<option value="seminar">Seminar</option>
+<option value="entrepreneurship">Entrepreneurship</option>
+</select>
+<span class="material-symbols-outlined text-outline absolute right-3 top-2.5 pointer-events-none text-[20px]">expand_more</span>
+</div>
+</div>
+<!-- Organizing Club (Read-only) -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="club-society">
+              Organizing Club / Society
+            </label>
+<div class="flex items-center gap-2 h-10 px-3.5 bg-surface-container-high rounded-lg text-on-surface-variant font-label-md text-label-md cursor-not-allowed">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span class="truncate">ACM Student Chapter &amp; Tech Council</span>
+<span class="ml-auto text-outline text-[11px] font-body-sm">Locked</span>
+</div>
+</div>
+<!-- Rich Text Area with Markdown Bar -->
+<div class="md:col-span-2 flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="event-desc">
+                Event Description &amp; Guidelines <span class="text-error">*</span>
+</label>
+<div class="flex items-center gap-1 bg-surface-container-low px-2 py-0.5 rounded-lg text-on-surface-variant">
+<button class="p-1 hover:text-primary transition-colors" title="Bold" type="button">
+<span class="material-symbols-outlined text-[16px]">format_bold</span>
+</button>
+<button class="p-1 hover:text-primary transition-colors" title="Italic" type="button">
+<span class="material-symbols-outlined text-[16px]">format_italic</span>
+</button>
+<button class="p-1 hover:text-primary transition-colors" title="Bulleted list" type="button">
+<span class="material-symbols-outlined text-[16px]">format_list_bulleted</span>
+</button>
+<button class="p-1 hover:text-primary transition-colors" title="Link" type="button">
+<span class="material-symbols-outlined text-[16px]">link</span>
+</button>
+<button class="p-1 hover:text-primary transition-colors" title="Code snippet" type="button">
+<span class="material-symbols-outlined text-[16px]">code</span>
+</button>
+</div>
+</div>
+<textarea class="w-full p-3.5 bg-surface-container-low rounded-lg text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_2px_#3525cd] transition-all resize-y" id="event-desc" placeholder="Detail the agenda, tracks, mentor panel, equipment requisites, and rules of engagement..." rows="5">### Overview
+HackNova 2025 invites student creators, developers, and designers to build transformative multimodal AI agents. 
+
+• 36 Hours of continuous hackathon sprints
+• Industry mentorship from faculty and alumni labs
+• Direct evaluation by Dean of Academics and Venture scouts</textarea>
+</div>
+<!-- Banner Upload Component -->
+<div class="md:col-span-2 flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold">
+              Event Cover Banner
+            </label>
+<div class="relative bg-surface-container-low rounded-xl p-4 flex flex-col md:flex-row items-center gap-4 transition-all hover:bg-surface-container cursor-pointer group">
+<!-- Preview thumbnail -->
+<div class="relative w-full md:w-48 h-28 rounded-lg overflow-hidden shrink-0 shadow-sm">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A modern university hackathon promotional poster featuring deep purple and electric indigo geometric vector graphics with vibrant typography for HackNova tech festival" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJ3zCWYthIkuSbBgEhTc5T8c10fQZgO1nVwPmE5PgBrize6fJ7RQc6zOjMlBL6oK7pGumaz3P9acwtDN0VeRHkEbCSIuj5cbVVrRfcH0UHWFHXmLNRUuTRuIYtNkzj_w9B0UMIXvJhYVsOQuc30VPekGQScFOHbFnXZJwhHaGyWRRf5fipofDgsm1SZkFKyYB-YGpQu3f4bQAQRSaPSou5ZR8QQpud7EtAnv2KCxzV"/>
+<span class="absolute bottom-1.5 left-1.5 bg-surface/90 backdrop-blur-sm text-on-surface font-label-sm text-[10px] px-2 py-0.5 rounded font-semibold">
+                  1200 × 630 px
+                </span>
+</div>
+<div class="flex-1 text-center md:text-left space-y-1">
+<div class="flex items-center justify-center md:justify-start gap-1.5 text-primary font-label-md text-label-md font-semibold">
+<span class="material-symbols-outlined text-[20px]">cloud_upload</span>
+<span>Drag &amp; drop banner image or browse files</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Supports High-Res PNG, JPG, or WEBP up to 5MB. Banner is displayed on Student Hub Discovery feed and printed badge QR passes.
+                </p>
+<div class="pt-1 flex items-center justify-center md:justify-start gap-2">
+<span class="font-label-sm text-[11px] bg-surface-container-high px-2 py-0.5 rounded text-on-surface-variant">Recommended ratio 1.91:1</span>
+<span class="font-label-sm text-[11px] text-primary font-medium hover:underline">Replace image</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: Date, Schedule & Venue -->
+<section class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm space-y-space-md">
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-2.5">
+<div class="w-7 h-7 rounded-md bg-secondary/10 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">2. Date, Schedule &amp; Venue</h2>
+</div>
+<span class="font-label-sm text-label-sm bg-emerald-50 text-emerald-700 px-2.5 py-1 rounded-full font-semibold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+            Venue Matrix Synced
+          </span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Start Date & Time -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="start-datetime">
+              Event Start Date &amp; Time <span class="text-error">*</span>
+</label>
+<div class="relative">
+<input class="w-full h-10 px-3.5 pr-10 bg-surface-container-low rounded-lg text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_2px_#3525cd] transition-all" id="start-datetime" type="datetime-local" value="2025-11-14T09:00"/>
+<span class="material-symbols-outlined text-outline absolute right-3 top-2.5 pointer-events-none text-[20px]">calendar_today</span>
+</div>
+</div>
+<!-- End Date & Time -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="end-datetime">
+              Event End Date &amp; Time <span class="text-error">*</span>
+</label>
+<div class="relative">
+<input class="w-full h-10 px-3.5 pr-10 bg-surface-container-low rounded-lg text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_2px_#3525cd] transition-all" id="end-datetime" type="datetime-local" value="2025-11-15T21:00"/>
+<span class="material-symbols-outlined text-outline absolute right-3 top-2.5 pointer-events-none text-[20px]">event_repeat</span>
+</div>
+</div>
+<!-- Registration Deadline -->
+<div class="md:col-span-2 flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="reg-deadline">
+              Registration Closing Cutoff <span class="text-error">*</span>
+</label>
+<div class="relative">
+<input class="w-full h-10 px-3.5 pr-10 bg-surface-container-low rounded-lg text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_2px_#3525cd] transition-all" id="reg-deadline" type="datetime-local" value="2025-11-12T23:59"/>
+<span class="material-symbols-outlined text-outline absolute right-3 top-2.5 pointer-events-none text-[20px]">timer</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Automatic RSVP locking occurs at this timestamp across mobile and web interfaces.</span>
+</div>
+<!-- Campus Venue Selector with Availability Badge -->
+<div class="md:col-span-2 flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="venue-selector">
+              Campus Venue Allocation <span class="text-error">*</span>
+</label>
+<div class="relative">
+<select class="w-full h-10 px-3.5 pr-10 bg-surface-container-low rounded-lg text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_2px_#3525cd] appearance-none cursor-pointer transition-all" id="venue-selector">
+<option selected="" value="apj">APJ Abdul Kalam Auditorium (Cap: 450) — Available</option>
+<option disabled="" value="turing">Turing Lab 4B (Cap: 120) — Booked (Robotics League)</option>
+<option value="senate">Senate Complex Seminar Hall (Cap: 200) — Available</option>
+<option value="openair">Vivekananda Open Air Amphitheatre (Cap: 900) — Available</option>
+</select>
+<span class="material-symbols-outlined text-outline absolute right-3 top-2.5 pointer-events-none text-[20px]">place</span>
+</div>
+</div>
+<!-- Virtual / Hybrid Toggle & Dynamic Meeting Link -->
+<div class="md:col-span-2 bg-surface-container-low p-4 rounded-xl space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-primary text-[22px]">podium</span>
+<div>
+<div class="font-label-md text-label-md text-on-surface font-semibold">Enable Hybrid / Virtual Streaming</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Broadcast keynotes and allow remote participant submissions.</div>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" id="hybrid-toggle" onchange="document.getElementById('hybrid-link-container').classList.toggle('hidden', !this.checked)" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="pt-2" id="hybrid-link-container">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold mb-1 block" for="meeting-link">
+                Broadcast / Zoom / Teams Meeting URL
+              </label>
+<div class="relative">
+<input class="w-full h-10 pl-9 pr-3.5 bg-surface-container-lowest rounded-lg text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:shadow-[0_0_0_2px_#3525cd] transition-all" id="meeting-link" placeholder="https://campus.zoom.us/j/8839210291" type="url" value="https://campus.zoom.us/j/9482103810"/>
+<span class="material-symbols-outlined text-outline absolute left-2.5 top-2.5 text-[18px]">videocam</span>
+</div>
+<span class="font-body-sm text-[11px] text-on-surface-variant mt-1 block">Meeting link is only accessible to verified ticket holders 15 minutes before the event.</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Ticketing, Pricing & Razorpay Configuration -->
+<section class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm space-y-space-md">
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-2.5">
+<div class="w-7 h-7 rounded-md bg-tertiary-container/20 text-tertiary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">confirmation_number</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">3. Ticketing, Pricing &amp; Capacity</h2>
+</div>
+<span class="font-label-sm text-label-sm bg-primary-fixed text-on-primary-fixed px-2.5 py-1 rounded-full font-semibold">Tier 1 Gate</span>
+</div>
+<!-- Access Type Radios -->
+<div class="space-y-2">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Event Access Model</span>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<label class="flex items-start gap-3 p-3.5 rounded-xl bg-surface-container-low cursor-pointer hover:bg-surface-container transition-colors">
+<input class="mt-1 text-primary focus:ring-primary h-4 w-4" name="access-type" onchange="togglePricingSection(false)" type="radio" value="free"/>
+<div>
+<span class="font-label-md text-label-md text-on-surface font-semibold block">Free Event RSVP</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Zero admission charges for verified university roll numbers.</span>
+</div>
+</label>
+<label class="flex items-start gap-3 p-3.5 rounded-xl bg-primary/5 cursor-pointer transition-colors shadow-sm">
+<input checked="" class="mt-1 text-primary focus:ring-primary h-4 w-4" name="access-type" onchange="togglePricingSection(true)" type="radio" value="paid"/>
+<div>
+<span class="font-label-md text-label-md text-on-surface font-semibold block flex items-center gap-1.5">
+                  Paid Registration Pass
+                  <span class="material-symbols-outlined text-primary text-[16px]">verified</span>
+</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Automated campus fee settlement via Razorpay integration.</span>
+</div>
+</label>
+</div>
+</div>
+<!-- Dynamic Paid Configuration Block -->
+<div class="bg-surface-container-low p-4 rounded-xl space-y-4" id="pricing-fields">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<!-- Fee Input -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="ticket-fee">
+                Registration Fee per Participant
+              </label>
+<div class="relative">
+<span class="absolute left-3.5 top-2 font-headline-sm text-headline-sm text-on-surface font-bold">₹</span>
+<input class="w-full h-10 pl-8 pr-3.5 bg-surface-container-lowest rounded-lg text-on-surface font-headline-sm text-headline-sm font-bold focus:outline-none focus:shadow-[0_0_0_2px_#3525cd] transition-all" id="ticket-fee" min="0" type="number" value="249"/>
+</div>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Standard 2.2% campus payment processing fee handled automatically.</span>
+</div>
+<!-- Razorpay Badge & Route -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold">
+                Settlement Gateway
+              </label>
+<div class="h-10 px-3.5 bg-surface-container-lowest rounded-lg flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">Connected: ACM_Univ_Tier1</span>
+</div>
+<span class="font-label-sm text-[11px] bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded font-bold">Razorpay Live</span>
+</div>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Direct credit to Student Affairs Account #4820-9921.</span>
+</div>
+</div>
+</div>
+<!-- Capacity & Team Limits -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md pt-2">
+<!-- Maximum Capacity & Waitlist -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="max-capacity">
+                Seat Allocation / Capacity <span class="text-error">*</span>
+</label>
+<div class="flex items-center gap-1.5 text-on-surface-variant">
+<span class="font-body-sm text-body-sm">Waitlist</span>
+<input checked="" class="rounded text-primary focus:ring-primary w-4 h-4 cursor-pointer" id="waitlist-toggle" type="checkbox"/>
+</div>
+</div>
+<div class="relative">
+<input class="w-full h-10 px-3.5 bg-surface-container-low rounded-lg text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_2px_#3525cd] transition-all" id="max-capacity" type="number" value="200"/>
+<span class="material-symbols-outlined text-outline absolute right-3 top-2.5 pointer-events-none text-[20px]">group</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Auditorium soft ceiling: 450 participants.</span>
+</div>
+<!-- Team Size Configuration -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold">
+              Participation Mode
+            </label>
+<div class="grid grid-cols-2 gap-2">
+<div class="relative">
+<span class="absolute left-2.5 top-2.5 font-label-sm text-[11px] text-outline uppercase font-semibold">Min</span>
+<input class="w-full h-10 pl-11 pr-3 bg-surface-container-low rounded-lg text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_2px_#3525cd]" max="10" min="1" type="number" value="2"/>
+</div>
+<div class="relative">
+<span class="absolute left-2.5 top-2.5 font-label-sm text-[11px] text-outline uppercase font-semibold">Max</span>
+<input class="w-full h-10 pl-11 pr-3 bg-surface-container-low rounded-lg text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_2px_#3525cd]" max="10" min="1" type="number" value="4"/>
+</div>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Default team formation range: 2 to 4 engineers per roster.</span>
+</div>
+</div>
+</section>
+<!-- Section 4: Admin Approvals & Verification Checklist -->
+<section class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm space-y-space-md">
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-2.5">
+<div class="w-7 h-7 rounded-md bg-secondary-container/20 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">4. Compliance &amp; Institutional Governance</h2>
+</div>
+<span class="font-label-sm text-label-sm text-outline font-semibold">3 Clearances</span>
+</div>
+<div class="space-y-3">
+<label class="flex items-start gap-3 p-3 rounded-xl hover:bg-surface-container-low transition-colors cursor-pointer">
+<input checked="" class="mt-1 h-4 w-4 rounded text-primary focus:ring-primary cursor-pointer" type="checkbox"/>
+<div class="space-y-0.5">
+<span class="font-label-md text-label-md text-on-surface font-semibold block">Campus Security Clearance Requisition</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Automatic notification to Campus Security Marshals for night entry and gate badge checks.</p>
+</div>
+</label>
+<label class="flex items-start gap-3 p-3 rounded-xl hover:bg-surface-container-low transition-colors cursor-pointer">
+<input checked="" class="mt-1 h-4 w-4 rounded text-primary focus:ring-primary cursor-pointer" type="checkbox"/>
+<div class="space-y-0.5">
+<span class="font-label-md text-label-md text-on-surface font-semibold block">AV &amp; Lab Infrastructure Indent</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Requests 450Mbps high-speed dual VLAN switches, lapel microphones, and digital projection.</p>
+</div>
+</label>
+<label class="flex items-start gap-3 p-3 rounded-xl hover:bg-surface-container-low transition-colors cursor-pointer">
+<input checked="" class="mt-1 h-4 w-4 rounded text-primary focus:ring-primary cursor-pointer" type="checkbox"/>
+<div class="space-y-0.5">
+<span class="font-label-md text-label-md text-on-surface font-semibold block">Faculty Coordinator Approval Endorsement</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Prof. K. Ramanathan (Dept. of Computer Science) pre-approved this academic sprint session.</p>
+</div>
+</label>
+</div>
+<!-- SLA Warning Banner -->
+<div class="flex items-start gap-3 p-4 rounded-xl bg-surface-container-high text-on-surface">
+<span class="material-symbols-outlined text-primary text-[22px] shrink-0 mt-0.5">info</span>
+<div class="space-y-1">
+<span class="font-label-md text-label-md font-semibold text-on-surface block">Student Affairs Operational SLA</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Events submitted are reviewed within 24-48 hours by Student Affairs Office. You will receive real-time SMS and in-app alerts upon status update.
+            </p>
+</div>
+</div>
+<!-- Action Footer -->
+<div class="pt-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+<button class="w-full sm:w-auto px-5 py-2.5 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors font-label-md text-label-md font-semibold" type="button">
+            Cancel
+          </button>
+<div class="flex items-center gap-3 w-full sm:w-auto justify-end">
+<button class="w-full sm:w-auto px-5 py-2.5 rounded-lg bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-colors font-label-md text-label-md font-semibold flex items-center justify-center gap-2" type="button">
+<span class="material-symbols-outlined text-[18px]">save</span>
+              Save as Draft
+            </button>
+<button class="w-full sm:w-auto px-6 py-2.5 rounded-lg bg-primary hover:bg-on-primary-fixed-variant text-on-primary transition-all font-label-md text-label-md font-bold shadow-md hover:shadow-lg flex items-center justify-center gap-2" id="submit-btn" type="button">
+<span>Submit for Admin Approval</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+</div>
+<!-- Contextual Right Rail / Live Summary Card (4 Cols) -->
+<div class="lg:col-span-4 flex flex-col gap-space-lg">
+<!-- Live Preview Tile -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm space-y-space-md sticky top-20">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider font-semibold">Live Feed Card Preview</span>
+<span class="font-label-sm text-[10px] bg-primary-fixed text-on-primary-fixed font-bold px-2 py-0.5 rounded-full">STUDENT VIEW</span>
+</div>
+<!-- Card Mockup -->
+<div class="overflow-hidden rounded-xl bg-surface-container-low shadow-sm">
+<div class="relative h-40 w-full overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Modern university campus tech innovation lab with students collaborating on coding hackathon projects with ambient purple and cyan lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0jBbkSUp57E5zYR-cOQaVhOOmKW49Rke0BshQRwUiHNBvpZExn7RRjX5vbEoGec7XiK6dQpoMSsfhfDWopIEKwLbRvfl4c5soa3xF9QmO5rGuah-myMM21uUu9BW86D-FEuABfsVhuwc8UeiViGSrEZx4ObnCFbOkENJ8C2zE5tMu8LpO0QY6cipTnrntJTHVRiUJLPNuHO7ds-Tt2itAa8SfRFTU1TUog0HBymaj"/>
+<div class="absolute top-2 left-2 bg-surface/90 backdrop-blur-md px-2.5 py-1 rounded-md text-on-surface font-label-sm text-[11px] font-bold">
+              Hackathon
+            </div>
+<div class="absolute top-2 right-2 bg-emerald-500 text-white px-2 py-0.5 rounded text-[11px] font-semibold">
+              ₹249 Pass
+            </div>
+</div>
+<div class="p-4 space-y-3">
+<div>
+<span class="font-label-sm text-[11px] text-primary font-semibold uppercase tracking-wider">ACM Student Chapter</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface leading-tight mt-0.5 line-clamp-1">
+                HackNova 2025: Autonomous AI Sprint
+              </h3>
+</div>
+<div class="space-y-1.5 font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary">calendar_month</span>
+<span>Nov 14 – Nov 15, 2025</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary">location_on</span>
+<span class="truncate">APJ Abdul Kalam Auditorium</span>
+</div>
+</div>
+<!-- Capacity Progress Spark -->
+<div class="pt-2 space-y-1">
+<div class="flex items-center justify-between font-label-sm text-[11px]">
+<span class="text-on-surface-variant">Capacity Forecast</span>
+<span class="text-on-surface font-bold">0 / 200 Allocated</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 15%;"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Venue Spotlight / Location Snapshot -->
+<div class="space-y-2 pt-2">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Venue Map Coordinates</span>
+<span class="font-body-sm text-[11px] text-primary hover:underline cursor-pointer font-medium">Change hall</span>
+</div>
+<div class="w-full h-36 bg-cover bg-center rounded-xl overflow-hidden relative shadow-inner" data-location="APJ Abdul Kalam Auditorium, University Campus" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCah8YurZyVYSqsuSn0utBgb0MvnPhK1CMM6JAkuJBSN-sBYHyrkOzaDaq6YMMhnVSri2xovZdRGk4dtes7I6s5OmcmF7fTPTX6pmnAnv3tFlc6aBZ38dsh-YW_H1F3jolYqAKdY1w8Zdz-tJ4fDrxMGkNBKsKieIEsnG8p6g9u_LqJUMaRQWMbF40lgHZ4nc_KiI0H1oEW1XZkI_PXXf7_K3OVflqVm4tZYPnyl87y')">
+<div class="absolute inset-0 bg-primary/10 pointer-events-none"></div>
+<div class="absolute bottom-2 left-2 bg-surface/90 backdrop-blur-md px-2.5 py-1 rounded-md text-on-surface text-[11px] font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[14px]">my_location</span>
+              Sector 4B • South Campus Gate
+            </div>
+</div>
+</div>
+<!-- Estimated Revenue Projection Matrix -->
+<div class="p-3.5 rounded-xl bg-surface-container space-y-2">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Projected Gross Collection</span>
+<span class="font-label-md text-label-md text-primary font-bold">₹49,800</span>
+</div>
+<div class="flex items-center justify-between text-body-sm text-[12px] text-outline">
+<span>200 registrations @ ₹249</span>
+<span>Net: ~₹48,704</span>
+</div>
+</div>
+<!-- Guidelines Quick Reference -->
+<div class="space-y-2 pt-1">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold block">Submission Requirements</span>
+<ul class="space-y-1.5 text-on-surface-variant font-body-sm text-body-sm">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-emerald-600 text-[16px] shrink-0 mt-0.5">check_circle</span>
+<span>Banner conforms to university branding criteria.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-emerald-600 text-[16px] shrink-0 mt-0.5">check_circle</span>
+<span>No overlapping event registered in APJ Auditorium.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-emerald-600 text-[16px] shrink-0 mt-0.5">check_circle</span>
+<span>Dean of Student Affairs review SLA: 24h – 48h.</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</form>
+</div>
+<script>
+  function togglePricingSection(isPaid) {
+    const fields = document.getElementById('pricing-fields');
+    if (fields) {
+      if (isPaid) {
+        fields.classList.remove('hidden');
+      } else {
+        fields.classList.add('hidden');
+      }
+    }
+  }
+
+  document.getElementById('submit-btn')?.addEventListener('click', function() {
+    const btn = this;
+    const originalText = btn.innerHTML;
+    btn.innerHTML = '<span class="material-symbols-outlined animate-spin text-[18px]">progress_activity</span><span>Validating & Dispatching...</span>';
+    btn.disabled = true;
+    setTimeout(() => {
+      btn.innerHTML = '<span class="material-symbols-outlined text-[18px]">check</span><span>Submitted for Review!</span>';
+      btn.classList.remove('bg-primary');
+      btn.classList.add('bg-emerald-600');
+    }, 1200);
+  });
+</script></main></div></body></html>

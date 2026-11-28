@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-secondary-fixed-variant": "#2f2ebe", "on-primary": "#ffffff", "tertiary-fixed-dim": "#89ceff", "outline": "#777587", "tertiary-fixed": "#c9e6ff", "on-tertiary-container": "#b8e0ff", "primary-fixed": "#e2dfff", "outline-variant": "#c7c4d8", "surface-bright": "#faf8ff", "on-secondary-container": "#fffbff", "inverse-primary": "#c3c0ff", "on-background": "#131b2e", "secondary-fixed": "#e1e0ff", "on-tertiary": "#ffffff", "secondary-fixed-dim": "#c0c1ff", "error": "#ba1a1a", "on-tertiary-fixed-variant": "#004c6e", "primary-fixed-dim": "#c3c0ff", "error-container": "#ffdad6", "inverse-surface": "#283044", "on-primary-container": "#dad7ff", "surface-container-lowest": "#ffffff", "on-secondary-fixed": "#07006c", "on-error": "#ffffff", "secondary": "#4648d4", "on-tertiary-fixed": "#001e2f", "surface-container-low": "#f2f3ff", "secondary-container": "#6063ee", "primary-container": "#4f46e5", "surface-tint": "#4d44e3", "inverse-on-surface": "#eef0ff", "on-primary-fixed": "#0f0069", "on-error-container": "#93000a", "primary": "#3525cd", "surface-container": "#eaedff", "on-primary-fixed-variant": "#3323cc", "on-surface": "#131b2e", "surface-dim": "#d2d9f4", "surface-container-high": "#e2e7ff", "on-secondary": "#ffffff", "surface-container-highest": "#dae2fd", "surface-variant": "#dae2fd", "background": "#faf8ff", "tertiary-container": "#006693", "tertiary": "#004d70", "surface": "#faf8ff", "on-surface-variant": "#464555" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-sm": "0.5rem", "space-xs": "0.25rem", "space-xl": "2rem", "margin": "2rem", "space-md": "1rem", "gutter-mobile": "1rem", "margin-mobile": "1rem", "gutter": "1.5rem", "space-lg": "1.5rem" }, "fontFamily": { "display-hero-mobile": [ "Plus Jakarta Sans" ], "body-md": [ "Inter" ], "body-lg": [ "Inter" ], "headline-sm": [ "Plus Jakarta Sans" ], "stat-counter": [ "Plus Jakarta Sans" ], "headline-lg-mobile": [ "Plus Jakarta Sans" ], "label-md": [ "Inter" ], "body-sm": [ "Inter" ], "headline-md": [ "Plus Jakarta Sans" ], "label-sm": [ "Inter" ], "display-hero": [ "Plus Jakarta Sans" ], "headline-lg": [ "Plus Jakarta Sans" ] }, "fontSize": { "display-hero-mobile": [ "2.25rem", { "lineHeight": "2.75rem", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "body-md": [ "0.875rem", { "lineHeight": "1.375rem", "fontWeight": "400" } ], "body-lg": [ "1.125rem", { "lineHeight": "1.75rem", "fontWeight": "400" } ], "headline-sm": [ "1.25rem", { "lineHeight": "1.75rem", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "stat-counter": [ "2.25rem", { "lineHeight": "2.5rem", "letterSpacing": "-0.03em", "fontWeight": "700" } ], "headline-lg-mobile": [ "1.5rem", { "lineHeight": "2rem", "letterSpacing": "-0.015em", "fontWeight": "600" } ], "label-md": [ "0.875rem", { "lineHeight": "1.25rem", "fontWeight": "500" } ], "body-sm": [ "0.75rem", { "lineHeight": "1.125rem", "fontWeight": "400" } ], "headline-md": [ "1.5rem", { "lineHeight": "2rem", "letterSpacing": "-0.015em", "fontWeight": "600" } ], "label-sm": [ "0.75rem", { "lineHeight": "1rem", "letterSpacing": "0.025em", "fontWeight": "600" } ], "display-hero": [ "3rem", { "lineHeight": "3.5rem", "letterSpacing": "-0.025em", "fontWeight": "700" } ], "headline-lg": [ "2rem", { "lineHeight": "2.5rem", "letterSpacing": "-0.02em", "fontWeight": "700" } ] } } } };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-md z-40 flex items-center justify-between px-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-sm"><img alt="CampusConnect Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrALkhghmuk_jkvKIDBcfMSiYf3n8dsRuTp6-26WmPuhChT7ImOpHDPOV2dFvnPAiaYPyMAWI6NDPvzjGCEioUxfwISWhuGW6ay_rfNea9PAcrq5kHylFY-M2dZbw183eqrsHbFOrWKBxZHV77AYtsUjkselkLDLUegNMpyyGZIZWRw6AxTdIhMA3_EpuHthH6YmIYeHXapOmqPeDA1O0_oHo7wFkmRZMdLl8GxGlS2rBg"/><span class="font-headline-sm text-headline-sm text-on-surface">CampusConnect</span></div><div class="h-5 w-px bg-outline-variant mx-space-xs"></div><div class="flex items-center gap-space-xs bg-surface-container-low px-space-sm py-1 rounded-full"><span class="material-symbols-outlined text-[18px] text-primary">verified_user</span><select aria-label="Workspace Role Switcher" class="bg-transparent font-label-sm text-label-sm text-on-surface font-semibold focus:outline-none cursor-pointer pr-1"><option selected="" value="student">Student View</option><option value="organizer">Organizer Suite</option><option value="admin">Campus Admin</option></select></div></div><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center bg-surface-container-low px-space-sm py-1.5 rounded-lg w-72 text-on-surface-variant"><span class="material-symbols-outlined text-[18px] mr-space-xs text-outline">search</span><input aria-label="Search campus events and spaces" class="bg-transparent font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none w-full" placeholder="Search events, venues, clubs..." type="text"/><kbd class="font-label-sm text-[10px] bg-surface-container-highest px-1.5 py-0.5 rounded text-on-surface-variant font-medium">⌘K</kbd></div><nav class="hidden xl:flex items-center gap-space-md" data-active-classes="text-primary font-semibold"><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="explore-events" href="#">Explore</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="campus-calendar" href="#">Calendar</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="student-directory" href="#">Directory</a></nav><div class="flex items-center gap-space-sm"><button aria-label="Notifications" class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 bg-error rounded-full ring-2 ring-surface-container-lowest"></span></button><button aria-label="Campus Support" class="p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">help_outline</span></button><div class="h-5 w-px bg-outline-variant mx-space-xs hidden sm:block"></div><div class="flex items-center gap-space-sm pl-space-xs"><div class="relative"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5HbHWkKkGGqyNGxAs1sBb1L6CJwUJpYL6ZFpX1QKJUcm492etzpMXH_4BdzjyZpm9Xqgeue_u24nuUwRv13fZqez7dQqZBZwDVYDVQLPUd64UdeL9oK8FPb0QMHnoyZpMXskGeZ8uA9b9l2Q96xakhq5vUEDzlD277cGe5U9SLA9F8RM3ZsBvvaG5feYV1haoTR6wwplccwEdOv0BNY8JRhZElnIlSSG6T_dl28W0"/><span class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-emerald-500 rounded-full ring-2 ring-surface-container-lowest"></span></div><div class="hidden sm:flex flex-col text-left"><span class="font-label-sm text-label-sm text-on-surface leading-none">Alex Rivera</span><span class="font-body-sm text-[11px] text-on-surface-variant leading-tight">Class of '26</span></div><span class="material-symbols-outlined text-[18px] text-outline hidden sm:block">expand_more</span></div></div></div></header><aside class="fixed left-0 top-16 bottom-0 w-64 bg-surface-container-lowest z-30 flex flex-col justify-between p-space-md overflow-y-auto shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col gap-space-lg"><div class="flex flex-col gap-space-xs"><span class="font-label-sm text-label-sm uppercase text-outline px-space-sm font-semibold tracking-wider">Student Hub</span><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg"><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="overview-dashboard" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span><span>Overview</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="explore-events" href="#"><span class="material-symbols-outlined text-[20px]">event</span><span>Discover Events</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="my-registrations" href="#"><span class="material-symbols-outlined text-[20px]">confirmation_number</span><span>My Tickets</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="campus-calendar" href="#"><span class="material-symbols-outlined text-[20px]">calendar_month</span><span>Schedule</span></a></nav></div><div class="flex flex-col gap-space-xs"><span class="font-label-sm text-label-sm uppercase text-outline px-space-sm font-semibold tracking-wider">Event Organizer</span><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg"><a aria-current="page" class="flex items-center gap-space-sm px-space-sm py-2 transition-colors bg-primary-container text-on-primary-container font-semibold rounded-lg" data-path="event-management" href="#"><span class="material-symbols-outlined text-[20px]">edit_calendar</span><span>Manage Events</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="attendee-checkin" href="#"><span class="material-symbols-outlined text-[20px]">qr_code_scanner</span><span>Live Check-in</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="venue-reservations" href="#"><span class="material-symbols-outlined text-[20px]">meeting_room</span><span>Venue Bookings</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="event-analytics" href="#"><span class="material-symbols-outlined text-[20px]">insights</span><span>Analytics</span></a></nav></div><div class="flex flex-col gap-space-xs"><span class="font-label-sm text-label-sm uppercase text-outline px-space-sm font-semibold tracking-wider">Administration</span><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg"><a class="flex items-center justify-between px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="approvals-queue" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">task_alt</span><span>Approvals</span></div><span class="font-label-sm text-xs bg-error-container text-on-error-container px-1.5 py-0.5 rounded-full font-bold">5</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="club-directory" href="#"><span class="material-symbols-outlined text-[20px]">groups</span><span>Student Orgs</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="audit-logs" href="#"><span class="material-symbols-outlined text-[20px]">history</span><span>Audit Logs</span></a></nav></div></div><div class="pt-space-md bg-surface-container-low rounded-xl p-space-sm flex flex-col gap-space-xs"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-primary text-[20px]">campaign</span><span class="font-label-md text-label-md text-on-surface font-semibold">Fall Fest 2025</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-snug">Submissions close Friday 5 PM.</p><a class="font-label-sm text-label-sm text-primary hover:underline font-semibold mt-1" data-path="event-management" href="#">Submit Proposal →</a></div></aside><div class="pl-64"><main class="pt-16 min-h-screen bg-surface w-full px-space-xl py-space-lg"><div class="flex flex-col w-full">
+<!-- Dynamic Top Alert Notification Banner -->
+<div class="mb-space-lg p-space-md rounded-xl bg-surface-container-low flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-sm shadow-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-8 h-8 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate">Official Organization Workspace Verified</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm">Academic Year 2024-25</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Institutional Tier: Engineering Sciences Faculty Council &amp; ACM Chapter #41028</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm shrink-0">
+<span class="font-body-sm text-body-sm text-on-surface-variant hidden md:inline">Gateway health: Normal</span>
+<div class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></div>
+<span class="font-label-sm text-label-sm text-emerald-800 font-medium">Razorpay 2.4 Live</span>
+</div>
+</div>
+<!-- Header Section with Distinctive Typography Hierarchy -->
+<section class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md mb-space-xl">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-space-xs text-secondary font-label-sm text-label-sm font-semibold tracking-wider uppercase">
+<span>Workspace • Student Affiliated Orgs</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+        Organizer Hub <span class="text-on-surface-variant font-normal">—</span> ACM Student Chapter &amp; Tech Council
+      </h1>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        Monitor real-time participant volume, automate access approvals, and disburse event assets.
+      </p>
+</div>
+<!-- Quick CTA Action Suite -->
+<div class="flex flex-wrap items-center gap-space-sm">
+<button class="inline-flex items-center gap-space-xs px-space-md py-2.5 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container-low font-label-md text-label-md shadow-sm transition-all active:scale-[0.99]" type="button">
+<span class="material-symbols-outlined text-[18px] text-outline">file_download</span>
+<span>Download Consolidated Reports</span>
+</button>
+<button class="inline-flex items-center gap-space-xs px-space-md py-2.5 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md shadow-sm hover:opacity-95 transition-all active:scale-[0.99]" type="button">
+<span class="material-symbols-outlined text-[20px]">add</span>
+<span class="font-semibold">+ Create New Event</span>
+</button>
+</div>
+</section>
+<!-- Key Metrics Bento Grid (Clean SaaS Stat Surfaces) -->
+<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md mb-space-xl">
+<!-- Stat 1: Total Events -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow relative overflow-hidden">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">Total Lifecycle Events</span>
+<div class="w-8 h-8 rounded-lg bg-surface-container-low text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">calendar_view_week</span>
+</div>
+</div>
+<div class="mt-space-md">
+<div class="flex items-baseline gap-space-xs">
+<span class="font-stat-counter text-stat-counter text-on-surface font-bold">12</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">scheduled</span>
+</div>
+<div class="mt-3 flex items-center gap-2 pt-2 bg-surface-container-low/50 px-2 py-1.5 rounded-lg text-on-surface-variant font-body-sm text-body-sm">
+<span class="inline-flex items-center text-on-surface font-medium">8 Completed</span>
+<span class="text-outline-variant">•</span>
+<span class="inline-flex items-center text-primary font-medium">3 Active</span>
+<span class="text-outline-variant">•</span>
+<span class="inline-flex items-center text-amber-700 font-medium">1 In Review</span>
+</div>
+</div>
+</div>
+<!-- Stat 2: Total Registrations -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow relative overflow-hidden">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">Total Registrations</span>
+<div class="w-8 h-8 rounded-lg bg-surface-container-low text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">groups_3</span>
+</div>
+</div>
+<div class="mt-space-md">
+<div class="flex items-baseline gap-space-xs">
+<span class="font-stat-counter text-stat-counter text-on-surface font-bold">1,420</span>
+<span class="font-label-sm text-label-sm text-emerald-700 font-semibold flex items-center">
+<span class="material-symbols-outlined text-[16px]">trending_up</span> +18%
+          </span>
+</div>
+<p class="mt-3 font-body-sm text-body-sm text-on-surface-variant flex items-center justify-between">
+<span>Active monthly cycle</span>
+<span class="font-semibold text-on-surface">94.6% checked in</span>
+</p>
+</div>
+</div>
+<!-- Stat 3: Total Revenue Collected -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow relative overflow-hidden">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">Net Event Revenue</span>
+<div class="w-8 h-8 rounded-lg bg-surface-container-low text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">payments</span>
+</div>
+</div>
+<div class="mt-space-md">
+<div class="flex items-baseline gap-space-xs">
+<span class="font-stat-counter text-stat-counter text-on-surface font-bold">₹84,500</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">INR</span>
+</div>
+<div class="mt-3 flex items-center justify-between font-body-sm text-body-sm text-on-surface-variant">
+<span class="flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+            Razorpay Direct
+          </span>
+<span class="font-medium text-on-surface">Auto-settled</span>
+</div>
+</div>
+</div>
+<!-- Stat 4: Average Attendance Rate -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow relative overflow-hidden">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">Avg. Attendance Rate</span>
+<div class="w-8 h-8 rounded-lg bg-surface-container-low text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">fact_check</span>
+</div>
+</div>
+<div class="mt-space-md">
+<div class="flex items-baseline justify-between">
+<span class="font-stat-counter text-stat-counter text-on-surface font-bold">88.4%</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">+3.2% vs avg</span>
+</div>
+<div class="mt-3 w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-primary-container h-full rounded-full" style="width: 88.4%;"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Workspace Canvas: Main Data Table & Right Action/Stream Split -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-lg items-start">
+<!-- Left 8 Columns: Events in Review & Upcoming Events Management Table -->
+<div class="xl:col-span-8 flex flex-col gap-space-lg">
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col">
+<!-- Table Header & Controls Bar -->
+<div class="p-space-md flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-md bg-surface-container-lowest">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Events in Review &amp; Upcoming Events</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Track authorization progress, participant queues, and manage entry tokens.</p>
+</div>
+<!-- Filter Tabs -->
+<div class="flex items-center gap-1 bg-surface-container-low p-1 rounded-lg">
+<button class="px-3 py-1 text-label-sm font-label-sm rounded-md bg-surface-container-lowest text-primary font-semibold shadow-xs" type="button">All (4)</button>
+<button class="px-3 py-1 text-label-sm font-label-sm rounded-md text-on-surface-variant hover:text-on-surface" type="button">Active (3)</button>
+<button class="px-3 py-1 text-label-sm font-label-sm rounded-md text-on-surface-variant hover:text-on-surface" type="button">In Review (1)</button>
+</div>
+</div>
+<!-- Table Viewport -->
+<div class="w-full overflow-x-auto">
+<table class="w-full text-left font-body-sm text-body-sm">
+<thead class="bg-surface-container-low text-outline font-label-sm text-label-sm uppercase tracking-wider">
+<tr>
+<th class="py-3.5 px-space-md font-semibold" scope="col">Event Name</th>
+<th class="py-3.5 px-space-sm font-semibold" scope="col">Category</th>
+<th class="py-3.5 px-space-sm font-semibold" scope="col">Date &amp; Time</th>
+<th class="py-3.5 px-space-sm font-semibold" scope="col">Venue</th>
+<th class="py-3.5 px-space-sm font-semibold" scope="col">Seats / Regs</th>
+<th class="py-3.5 px-space-sm font-semibold" scope="col">Status</th>
+<th class="py-3.5 px-space-md text-right font-semibold" scope="col">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y-0 text-on-surface">
+<!-- Row 1: Hackathon (Approved & Live) -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-sm">
+<img class="w-10 h-10 rounded-lg object-cover shrink-0" data-alt="Close up photograph of college engineering students engaged in collaborative coding on modern laptops under vibrant indigo studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmvOHwdw0yJCo6jwXEmkC4DaGJEyvUf7wv0JYt7k9eQyP7aKetW6KTuVxUvYKljY5DNvbM1ByPN0kwJgxOKZtQDlnPSGe7mImPm0YeDjQY1CaP8HpeKfSjF412eYh3ROnZURUmtOblKcdTNIpYzj2cRv0sGs6u3viIhHWwMTwt-uWUh_T92i59ZDkdctnBrouKiM2X4hDoJL4-HkLj-NWk-Ca5cETbBPnXwbjLmJSd"/>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate">HackByte 4.0: Autonomous AI</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">ACM Special Interest Group</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-sm">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Hackathon</span>
+</td>
+<td class="py-space-md px-space-sm whitespace-nowrap">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-medium text-on-surface">Nov 18, 2024</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">09:00 AM IST</span>
+</div>
+</td>
+<td class="py-space-md px-space-sm">
+<span class="font-body-sm text-body-sm text-on-surface">APJ Auditorium &amp; Lab 4</span>
+</td>
+<td class="py-space-md px-space-sm">
+<div class="flex flex-col w-28 gap-1">
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface">
+<span class="font-semibold text-primary">340</span>
+<span class="text-on-surface-variant">/ 350</span>
+</div>
+<div class="w-full bg-surface-container-high h-1.5 rounded-full overflow-hidden">
+<div class="bg-rose-500 h-full rounded-full" style="width: 97%;"></div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-sm">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-800 font-label-sm text-label-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600 animate-pulse"></span>
+                    Approved &amp; Live
+                  </span>
+</td>
+<td class="py-space-md px-space-md text-right whitespace-nowrap">
+<div class="inline-flex items-center gap-1">
+<button class="p-1.5 rounded-md hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors" title="Manage Event" type="button">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+<button class="p-1.5 rounded-md hover:bg-surface-container-high text-primary hover:text-primary transition-colors" title="Take Attendance" type="button">
+<span class="material-symbols-outlined text-[18px]">qr_code_scanner</span>
+</button>
+<button class="p-1.5 rounded-md hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors" title="Edit Event" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2: Annual Tech Symposium (Approved & Live) -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-sm">
+<img class="w-10 h-10 rounded-lg object-cover shrink-0" data-alt="Auditorium stage with speaker at podium giving technical keynote with blue ambient backdrop lighting and attentive university audience" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAx6BB2Z8oKwUCYUQsBo9g1y_7Ztt1sRFNz-S3v1xtlEeREgfTx5GgdDx2_5C1mOXLGtYdbA4etlFQB7LAqlwGo46_qqlzxignqV2n_pGKEcGEhqtrZDAA2SC0XlbFZvn20Uy9z0mrvCQXO6FEg2Rcf14nsIMf_04YCgDrsSaEZtIYjOxk4ijxQbZwQQu9qRztESLVkZ30K0zVv-3i44JDAXHL-L71SpqJE6n7sgfn"/>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate">Apex ’24 Keynote &amp; Tech Con</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Tech Council Joint Series</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-sm">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Conference</span>
+</td>
+<td class="py-space-md px-space-sm whitespace-nowrap">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-medium text-on-surface">Nov 24, 2024</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">10:30 AM IST</span>
+</div>
+</td>
+<td class="py-space-md px-space-sm">
+<span class="font-body-sm text-body-sm text-on-surface">Main Convocation Hall</span>
+</td>
+<td class="py-space-md px-space-sm">
+<div class="flex flex-col w-28 gap-1">
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface">
+<span class="font-semibold text-primary">610</span>
+<span class="text-on-surface-variant">/ 800</span>
+</div>
+<div class="w-full bg-surface-container-high h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary-container h-full rounded-full" style="width: 76%;"></div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-sm">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-800 font-label-sm text-label-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
+                    Approved &amp; Live
+                  </span>
+</td>
+<td class="py-space-md px-space-md text-right whitespace-nowrap">
+<div class="inline-flex items-center gap-1">
+<button class="p-1.5 rounded-md hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors" title="Manage Event" type="button">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+<button class="p-1.5 rounded-md hover:bg-surface-container-high text-primary hover:text-primary transition-colors" title="Take Attendance" type="button">
+<span class="material-symbols-outlined text-[18px]">qr_code_scanner</span>
+</button>
+<button class="p-1.5 rounded-md hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors" title="Edit Event" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3: Quantum Computing Workshop (Pending Admin Approval) -->
+<tr class="hover:bg-surface-container-low/60 transition-colors bg-amber-50/20">
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed shrink-0">
+<span class="material-symbols-outlined text-[20px]">science</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate">Hands-on Quantum Simulators</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Dept of Physics Collaboration</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-sm">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Hands-on Lab</span>
+</td>
+<td class="py-space-md px-space-sm whitespace-nowrap">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-medium text-on-surface">Dec 02, 2024</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">02:00 PM IST</span>
+</div>
+</td>
+<td class="py-space-md px-space-sm">
+<span class="font-body-sm text-body-sm text-on-surface">CS Seminar Room B</span>
+</td>
+<td class="py-space-md px-space-sm">
+<div class="flex flex-col w-28 gap-1">
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface">
+<span class="font-semibold text-outline">0</span>
+<span class="text-on-surface-variant">/ 60 Cap</span>
+</div>
+<div class="w-full bg-surface-container-high h-1.5 rounded-full overflow-hidden">
+<div class="bg-outline h-full rounded-full" style="width: 0%;"></div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-sm">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-amber-50 text-amber-800 font-label-sm text-label-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+                    Pending Admin Approval
+                  </span>
+</td>
+<td class="py-space-md px-space-md text-right whitespace-nowrap">
+<div class="inline-flex items-center gap-1">
+<button class="p-1.5 rounded-md hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors" title="View Submission" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="p-1.5 rounded-md hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors" title="Edit Event" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4: UI/UX Campus Sprint (Approved & Live) -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-sm">
+<img class="w-10 h-10 rounded-lg object-cover shrink-0" data-alt="Students interacting around a design table with colorful design prototypes and sticky note wireframes in an bright open college studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkJmLLAwOXVN-6fgqeqCjkvsSfFSiBl29tr6hlfe5S6_44Tev76Tah7y320Ye-uAYbivByCBXr4gh3y1LpbaxAKNtXnAYOq2Wzgc-KOzd8yboMHdpSAmADlLItso_-H82i4FAGd8wH5BlPzQqU_Hl0HJ3P2pXqzM6TloExhhxcO_QPkFBDs6FEsQkPSNmUvAUi5e2NW3pZptd_ugi1dpaPIjsWFwwfoOOlJrl5htca"/>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate">Campus Design Sprint ’24</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Product Guild Joint Init</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-sm">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Design Camp</span>
+</td>
+<td class="py-space-md px-space-sm whitespace-nowrap">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-medium text-on-surface">Dec 08, 2024</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">03:30 PM IST</span>
+</div>
+</td>
+<td class="py-space-md px-space-sm">
+<span class="font-body-sm text-body-sm text-on-surface">Design Studio 2, Block C</span>
+</td>
+<td class="py-space-md px-space-sm">
+<div class="flex flex-col w-28 gap-1">
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface">
+<span class="font-semibold text-primary">120</span>
+<span class="text-on-surface-variant">/ 120</span>
+</div>
+<div class="w-full bg-surface-container-high h-1.5 rounded-full overflow-hidden">
+<div class="bg-rose-500 h-full rounded-full" style="width: 100%;"></div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-sm">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-800 font-label-sm text-label-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
+                    Approved &amp; Live
+                  </span>
+</td>
+<td class="py-space-md px-space-md text-right whitespace-nowrap">
+<div class="inline-flex items-center gap-1">
+<button class="p-1.5 rounded-md hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors" title="Manage Event" type="button">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+<button class="p-1.5 rounded-md hover:bg-surface-container-high text-primary hover:text-primary transition-colors" title="Take Attendance" type="button">
+<span class="material-symbols-outlined text-[18px]">qr_code_scanner</span>
+</button>
+<button class="p-1.5 rounded-md hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors" title="Edit Event" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Table Pagination & Footer Utility -->
+<div class="p-space-md flex items-center justify-between bg-surface-container-low text-on-surface-variant font-body-sm text-body-sm">
+<span>Showing 4 of 12 registered academic events</span>
+<div class="flex items-center gap-space-sm">
+<button class="px-3 py-1 rounded-md bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-xs hover:bg-surface-container" type="button">Previous</button>
+<button class="px-3 py-1 rounded-md bg-primary-container text-on-primary font-label-sm text-label-sm shadow-xs" type="button">1</button>
+<button class="px-3 py-1 rounded-md bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-xs hover:bg-surface-container" type="button">2</button>
+<button class="px-3 py-1 rounded-md bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-xs hover:bg-surface-container" type="button">Next</button>
+</div>
+</div>
+</div>
+<!-- Quick Action Panel (Distinctive Grid of High Frequency Operations) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm">
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[20px] text-primary">bolt</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Organizer Quick Action Matrix</h3>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Frequently Accessed Controls</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-sm">
+<!-- Action 1: Create Event -->
+<a class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-all group flex flex-col justify-between" href="#">
+<div class="w-10 h-10 rounded-lg bg-primary-container text-on-primary flex items-center justify-center mb-space-sm group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[22px]">add_circle</span>
+</div>
+<div>
+<span class="font-label-md text-label-md text-on-surface font-semibold block">Create Event</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Draft new venue and seat quota</p>
+</div>
+</a>
+<!-- Action 2: Take Attendance -->
+<a class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-all group flex flex-col justify-between" href="#">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest text-secondary flex items-center justify-center mb-space-sm group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[22px]">qr_code_scanner</span>
+</div>
+<div>
+<span class="font-label-md text-label-md text-on-surface font-semibold block">Take Attendance</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Instant gate check-in &amp; scanner</p>
+</div>
+</a>
+<!-- Action 3: Export Attendee List -->
+<a class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-all group flex flex-col justify-between" href="#">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest text-tertiary flex items-center justify-center mb-space-sm group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[22px]">download_for_offline</span>
+</div>
+<div>
+<span class="font-label-md text-label-md text-on-surface font-semibold block">Export Attendee List</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Download CSV &amp; Excel sheets</p>
+</div>
+</a>
+<!-- Action 4: Contact Admin Support -->
+<a class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-all group flex flex-col justify-between" href="#">
+<div class="w-10 h-10 rounded-lg bg-error-container text-on-error-container flex items-center justify-center mb-space-sm group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[22px]">contact_support</span>
+</div>
+<div>
+<span class="font-label-md text-label-md text-on-surface font-semibold block">Contact Admin Support</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Dean of Student Affairs hotline</p>
+</div>
+</a>
+</div>
+</div>
+</div>
+<!-- Right 4 Columns: Recent Registrations Live Stream & Venue Capacity Widget -->
+<div class="xl:col-span-4 flex flex-col gap-space-lg">
+<!-- Live Registration Stream Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col">
+<div class="flex items-center justify-between pb-space-sm mb-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-ping"></span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Recent Registrations Stream</h3>
+</div>
+<span class="font-label-sm text-label-sm text-outline font-mono">LIVE FEED</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">Real-time enrollments captured across all live department listings.</p>
+<!-- Stream Items -->
+<div class="flex flex-col gap-space-md">
+<!-- Feed Item 1 -->
+<div class="p-space-sm rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors flex items-start gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-primary-fixed text-primary flex items-center justify-center font-bold text-label-md shrink-0">
+              RS
+            </div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between gap-1">
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate">Rohan Sharma</span>
+<span class="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-800 font-label-sm text-label-sm font-semibold">Paid ₹199</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-mono">ENR: #2024CS8901 • HackByte 4.0</span>
+<div class="flex items-center justify-between mt-1 text-outline font-body-sm text-[11px]">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px] text-emerald-600">check_circle</span>
+                  RZP_txn_98a7cf
+                </span>
+<span>2 mins ago</span>
+</div>
+</div>
+</div>
+<!-- Feed Item 2 -->
+<div class="p-space-sm rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors flex items-start gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-secondary-fixed text-secondary flex items-center justify-center font-bold text-label-md shrink-0">
+              AP
+            </div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between gap-1">
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate">Ananya Patel</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface font-label-sm text-label-sm font-semibold">Free Pass</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-mono">ENR: #2023EC1044 • Apex ’24 Keynote</span>
+<div class="flex items-center justify-between mt-1 text-outline font-body-sm text-[11px]">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px] text-primary">verified</span>
+                  Institutional Waiver
+                </span>
+<span>7 mins ago</span>
+</div>
+</div>
+</div>
+<!-- Feed Item 3 -->
+<div class="p-space-sm rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors flex items-start gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-tertiary-fixed text-tertiary flex items-center justify-center font-bold text-label-md shrink-0">
+              DV
+            </div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between gap-1">
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate">Devansh Verma</span>
+<span class="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-800 font-label-sm text-label-sm font-semibold">Paid ₹199</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-mono">ENR: #2022ME3199 • HackByte 4.0</span>
+<div class="flex items-center justify-between mt-1 text-outline font-body-sm text-[11px]">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px] text-emerald-600">check_circle</span>
+                  RZP_txn_44b2fa
+                </span>
+<span>14 mins ago</span>
+</div>
+</div>
+</div>
+<!-- Feed Item 4 -->
+<div class="p-space-sm rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors flex items-start gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-surface-container-highest text-on-surface font-bold text-label-md shrink-0">
+              SK
+            </div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between gap-1">
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate">Sneha Kulkarni</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface font-label-sm text-label-sm font-semibold">Free Pass</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-mono">ENR: #2024CS0021 • Campus Design Sprint</span>
+<div class="flex items-center justify-between mt-1 text-outline font-body-sm text-[11px]">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px] text-primary">badge</span>
+                  Council Member
+                </span>
+<span>28 mins ago</span>
+</div>
+</div>
+</div>
+</div>
+<button class="mt-space-md w-full py-2 rounded-lg bg-surface-container text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm font-semibold transition-colors flex items-center justify-center gap-1" type="button">
+<span>View All 1,420 Enrolled Attendees</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+<!-- Campus Venue Occupancy / Capacity Pulse -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">Allocated Spaces Status</span>
+<span class="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-800 font-label-sm text-label-sm">Auditorium Booked</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-1">APJ Abdul Kalam Complex</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">Main Auditorium &amp; Annex Labs reserved for Nov 18 Hackathon setup.</p>
+<!-- Live Utilization Progress -->
+<div class="flex flex-col gap-2 p-space-sm rounded-lg bg-surface-container-low mb-space-sm">
+<div class="flex justify-between items-center text-label-sm font-label-sm">
+<span class="text-on-surface">Seat Utilization Cap</span>
+<span class="font-bold text-primary">97.1% Reserved</span>
+</div>
+<div class="w-full bg-surface-container-highest h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 97.1%;"></div>
+</div>
+<div class="flex justify-between text-body-sm font-body-sm text-on-surface-variant">
+<span>340 Tickets issued</span>
+<span>10 Emergency reserves left</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm text-outline font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px]">security</span>
+<span>Audio-visual equipment clearance approved</span>
+</div>
+</div>
+</div>
+</div>
+</div></main></div></body></html>

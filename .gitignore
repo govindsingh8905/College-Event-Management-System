@@ -1,0 +1,24 @@
+# Dependencies & OS artifacts
+node_modules/
+.DS_Store
+
+# Environment files & local overrides
+.env
+.env.*
+*.local
+!.env.example
+
+# Build outputs, logs, coverage & temporary files
+dist/
+dist-ssr/
+logs/
+*.log
+coverage/
+*.tmp
+tmp/
+
+# IDE & editor files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.sw?
