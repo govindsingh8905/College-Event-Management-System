@@ -49,7 +49,7 @@ It serves four user contexts:
 
 - **Public Visitors:** Browse approved campus events, search and filter by category/date/pricing, inspect event schedules, venues, fees, and live capacity before signing in.
 - **Students:** Register accounts, browse events, claim free event passes, complete paid registrations through Razorpay Checkout with server-side signature verification, track registration history and payment receipts, manage profile details, and read in-app notifications.
-- **Organizers:** Submit new event proposals (`pending` by default), edit owned events (triggering student update alerts), cancel events (with broadcast cancellation notifications), inspect participant rosters, mark attendance (`present` / `absent`), export CSV rosters, and review turnout/revenue reports.
+- **Organizers:** Submit new event proposals (`pending` by default), edit owned events (triggering student update alerts), cancel events (with broadcast cancellation notifications), inspect and filter participant rosters, mark attendance (`present` / `absent`), and review turnout/revenue reports.
 - **Administrators:** Monitor campus-wide metrics, approve or reject pending event proposals with mandatory rejection feedback, inspect students, provision organizer accounts, activate or deactivate user accounts, audit payment ledgers, and view campus reports.
 
 ---
@@ -98,7 +98,7 @@ Traditional college event management relies on fragmented tools—messaging grou
 - **Organizer Dashboard (`/organizer/dashboard`):** Summary KPIs across managed events, RSVPs, turnout, and ticketing, plus quick event actions.
 - **Create & Edit Events (`/organizer/create-event`):** Live event preview card with form validation; creates `pending` events (`POST /api/events`) requiring admin approval before appearing in public discovery, and supports editing owned events (`PUT /api/events/:id`) which notifies registered students.
 - **Manage Events (`/organizer/events`):** Filter owned events across all lifecycle statuses (`pending`, `published`, `rejected`, `cancelled`, `completed`) and cancel events (`DELETE /api/events/:id`) while notifying registered participants.
-- **Participants & Attendance (`/organizer/participants`):** Fetch registered students for owned events (`GET /api/events/:id/participants`), mark individual attendance (`present` / `absent` via `PUT /api/registrations/:id/attendance`), and export participant rosters to CSV in the browser.
+- **Participants & Attendance (`/organizer/participants`):** Fetch registered students for owned events (`GET /api/events/:id/participants`), search/filter participants by attendance status, and mark individual attendance (`present` / `absent` via `PUT /api/registrations/:id/attendance`).
 - **Organizer Reports (`/organizer/reports`):** Event-level turnout and registration summaries.
 
 ### Admin
@@ -594,7 +594,7 @@ Paid event registration uses **Razorpay Orders + Web Checkout + Backend HMAC-SHA
 ### Current Limitations
 - **No Razorpay Webhook Endpoint:** Server-to-server Razorpay webhooks (e.g., `payment.captured` / `payment.failed`) are not implemented. Confirmation currently depends on the client callback reaching `POST /api/payments/verify`.
 - **No Automated Refund Flow:** Cancelling an event marks the event `cancelled` and notifies registered students, but does not initiate automated Razorpay refunds.
-- **Offline Preview Mode:** When the backend API is unreachable on the client, UI fallback paths simulate preview registration flows without hitting live Razorpay servers.
+- **Backend-Required Checkout:** Paid checkout and registration in `RegistrationModal` strictly require an active backend server (`POST /api/payments/create-order` and `/verify`); while public discovery views and `adminService` provide offline preview fallbacks when the API is unreachable, `RegistrationModal` never simulates offline payment success.
 
 ---
 
